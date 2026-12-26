@@ -1,0 +1,63 @@
+{
+ "note": "new bright remakes for the night posts, filled in as each one is finished",
+ "cig": {
+  "asset": "6b2ecbbc7a06cb8c39806bfa",
+  "cover_ms": 700
+ },
+ "slp": {
+  "asset": "6b2ecef0c070b81a60d30af7",
+  "cover_ms": 700
+ },
+ "nrg": {
+  "asset": "6b2e78fe37cd741979662d54",
+  "cover_ms": 1700
+ },
+ "sit": {
+  "asset": "6b2edd837a06cb8c39808170",
+  "cover_ms": 800
+ },
+ "sod": {
+  "asset": "6b2ee22e6744d51de745a0ab",
+  "cover_ms": 700
+ },
+ "stn": {
+  "asset": "6b2eef651d8c8e1d2d314ab6",
+  "cover_ms": 1000
+ },
+ "clo": {
+  "asset": "6b2f319737cd7419796705e0",
+  "cover_ms": 1500
+ },
+ "hol": {
+  "asset": "6b2f3e6437cd74197967123c",
+  "cover_ms": 2000
+ },
+ "val": {
+  "asset": "6b2f58091f019993af97022f",
+  "cover_ms": 1200
+ },
+ "pac": {
+  "asset": "6b2f5cc81f019993af9706d6",
+  "cover_ms": 700
+ },
+ "sock": {
+  "asset": "6b2f60401d8c8e1d2d31bd27",
+  "cover_ms": 1200
+ },
+ "stand": {
+  "asset": "6b2f60401f019993af970a58",
+  "cover_ms": 1400
+ },
+ "cut": {
+  "asset": "6b2d5cd94a8aa49aaa034e15",
+  "cover_ms": 700
+ },
+ "vein": {
+  "asset": "6b2f6040514d5c2662e449c1",
+  "cover_ms": 1000
+ },
+ "skip": {
+  "asset": "6b2f60406744d51de74622af",
+  "cover_ms": 1000
+ }
+}

@@ -1,0 +1,4 @@
+3_Hole_In_The_Heart.mp4 ['h264,1080,1920,24/1,48.375000', 'aac,0/0,48.366000', '48.375000,65566117']
+ frames 1161 longest still 2 frames near 48.25 s; min/median motion 0.07 5.78 ; darkest frame mean 30.8 at 13.29
+ loop seam (last->first) 73.53
+ loudness -14.1 LUFS; true peak -2.2 dBFS

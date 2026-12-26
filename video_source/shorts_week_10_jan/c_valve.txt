@@ -1,0 +1,4 @@
+4_New_Heart_Valve.mp4 ['h264,1080,1920,24/1,48.166667', 'aac,0/0,48.161000', '48.166667,67449000']
+ frames 1156 longest still 0 frames near 0.0 s; min/median motion 0.75 6.3 ; darkest frame mean 59.2 at 7.29
+ loop seam (last->first) 45.82
+ loudness -14.1 LUFS; true peak -1.7 dBFS

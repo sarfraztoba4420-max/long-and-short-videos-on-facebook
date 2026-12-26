@@ -1,0 +1,4 @@
+1_Heart_Stent.mp4 ['h264,1080,1920,24/1,48.000000', 'aac,0/0,48.000000', '48.000000,73069440']
+ frames 1152 longest still 0 frames near 0.0 s; min/median motion 0.26 6.29 ; darkest frame mean 28.9 at 6.33
+ loop seam (last->first) 58.83
+ loudness -14.1 LUFS; true peak -2.2 dBFS

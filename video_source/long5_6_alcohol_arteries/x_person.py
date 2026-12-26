@@ -1,0 +1,44 @@
+# help scenes. EV mode doc: he talks with a doctor (scrubs, stethoscope) | phone: he is on the phone by a window, night turns to day and back (sky=[[t,0 night..1 day],...])
+exec(open('/tmp/claude-0/s/403302907423/scratchpad/wk3/base.py').read()); _T=T; _mat=mat; _proj=proj
+from hblend import *
+T=_T; mat=_mat; proj=_proj; HERE0=HERE; HERE=BPD; _src=open(BPD+'person.py').read(); lerp=lambda a,b,u:np.array(a,float)*(1-u)+np.array(b,float)*u; B=None
+exec(_src[_src.index('def palm(side)'):_src.index('def lapfix')]); EXP='expression/units/caucasian/'; T_=A+'textures/'
+_p=open('/tmp/claude-0/s/403302907423/scratchpad/walk/w_park.py').read(); exec(_p[_p.index('def who('):_p.index('CAST=dict(')]); exec(open('/tmp/claude-0/s/403302907423/scratchpad/lng/pre.py').read()); X_=(1,0,0); Y_=(0,1,0); Z_=(0,0,1)
+_c=open('/tmp/claude-0/s/403302907423/scratchpad/lng/x_crowd.py').read()
+MD=EV['mode']; from mathutils.bvhtree import BVHTree
+M_=who('male','caucasian','middleage',.40,'male_casualsuit06','short02','shoes04',dye=(.17,.10,.06),mu=.1,we=.18,tex='m_navy.png')
+def stand(t,q,talk=0.,look=0.,nod=0.,ges=None):
+    G={}; s=math.sin(t*1.4+q); G['root']=axr(X_,0)
+    for i,b in enumerate(('spine05','spine04','spine03','spine02','spine01')): G[b]=axr(X_,.35*s*(i>1)+.5*i*(ges is not None))
+    G['neck01']=axr(X_,2); G['head']=axr(Z_,look+2.5*math.sin(t*.8+q))@axr(X_,2+nod*math.sin(t*5.0+q)+1.5*talk*math.sin(t*6.3))
+    for sd,sg in(('L',1),('R',-1)):
+        B.aim(G,f'upperleg01.{sd}',(sg*.06,0,-1),0,f'lowerleg01.{sd}'); B.aim(G,f'lowerleg01.{sd}',(sg*.02,0,-1),0,f'foot.{sd}'); G[f'foot.{sd}']=axr(Z_,sg*8)
+        if ges and sd in ges: w=.12*math.sin(t*3.1+q); B.aim(G,f'upperarm01.{sd}',(sg*.22,-.30,-.95),0,f'lowerarm01.{sd}'); d=A3([-sg*.10+w,-.92,.34+.12*math.sin(t*2.3)]); d/=np.linalg.norm(d); B.aim(G,f'lowerarm01.{sd}',d,0,f'wrist.{sd}'); hand(G,sd,d+A3([0,0,.1]),A3([-sg*.35,.1,1.])); fingers(G,sd,[12,14,16,20],12.)
+        else: B.aim(G,f'upperarm01.{sd}',(sg*.19,.04,-1),0,f'lowerarm01.{sd}'); B.aim(G,f'lowerarm01.{sd}',(sg*.05,-.20,-1),0,f'wrist.{sd}'); hand(G,sd,(-sg*.02,-.14,-1),(-sg,.12,0)); fingers(G,sd,[14,17,20,24])
+    G['_loc']=A3([0,0,-B.floor]); return G
+def fc(t,q,talk=0.,sm_=.2,wor=0.): bl=max(0,1-abs(((t+q)%3.0)-.1)/.09); return {EXP+'eye-left-closure':bl,EXP+'eye-right-closure':bl,EXP+'mouth-corner-puller':sm_,EXP+'mouth-open':.30*talk*max(0,math.sin(t*9.3)*.6+math.sin(t*14.1+1)*.4+.15),EXP+'eyebrows-left-inner-up':wor,EXP+'eyebrows-right-inner-up':wor}
+if MD=='doc':
+    D_=who('female','african','middleage',.42,'male_casualsuit06' if False else 'female_casualsuit01','ponytail01','shoes03',dye=(.05,.04,.035),we=.08,ht=.12,ocol=(.035,.30,.34)); EM=empty(M_.obs,(-.44,0,0)); EM.rotation_euler=(0,0,math.radians(52)); ED=empty(D_.obs,(.44,0,0)); ED.rotation_euler=(0,0,math.radians(-52)); rub=mat('rub',(.020,.024,.035),.35,.6); chm=metal(mat('chm',(.75,.77,.80),.18,.4)); ST=[Tube('st',70,rub,10),Tube('st2',30,rub,10)]; CP=lathe([(0,0),(.019,0),(.021,.003),(.021,.010),(.016,.013),(0,.013)],chm,32); [setattr(o,'parent',ED) for o in(ST[0].o,ST[1].o,CP)]
+    wl=mat('wl',(.42,.56,.62),.9,0); mesh('wl',[(-6,2.6,-1),(6,2.6,-1),(6,2.6,4),(-6,2.6,4)],[(0,1,2,3)],wl,False); wn=mat('wn',(1,1,1),.5,0,emit=1.9,ec=(1,.97,.90)); [mesh('wn',[(x,2.58,1.0),(x+.66,2.58,1.0),(x+.66,2.58,2.3),(x,2.58,2.3)],[(0,1,2,3)],wn,False) for x in(-1.75,-1.03)]; cb=mat('cb',(.88,.91,.93),.4,.4); rbox((1.3,.4,.9),cb,.02,(1.35,2.3,.45)); rbox((1.3,.4,.6),cb,.02,(1.35,2.4,1.75)); crs=mat('crs',(.03,.50,.24),.4,.3,emit=.25,ec=(.04,.8,.35)); [rbox(s,crs,.008,(1.35,2.19,1.78)) for s in((.22,.02,.07),(.07,.02,.22))]; floor((.30,.40,.46),.35,fade=(9,14)); BG.inputs['Color'].default_value=(.55,.68,.76,1); BG.inputs['Strength'].default_value=.55
+    light((-1.9,-2.0,2.4),62,1.1,(1,.95,.88),(0,0,1.45)); light((2.1,-1.7,2.0),36,1.2,(.80,.90,1),(0,0,1.45)); light((0,1.9,2.5),50,1.2,(.85,.94,1),(0,0,1.5)); cam.dof.use_dof=True; cam.dof.aperture_fstop=2.2
+else:
+    ph=rbox((.074,.155,.009),mat('ph',(.012,.013,.018),.12,.9),.004); scr_=rbox((.066,.146,.002),mat('phs',(.03,.05,.08),.2,.9,emit=2.2,ec=(.45,.72,1)),.001); sky=mat('sky',(0,0,0),1,0,emit=1.,ec=(.02,.04,.12)); mesh('sk',[(-4,3.2,-1),(4,3.2,-1),(4,3.2,4.5),(-4,3.2,4.5)],[(0,1,2,3)],sky,False); wal=mat('wal',(.11,.13,.18),.9,0,.15,30,bd=.003); fr=mat('fr',(.62,.64,.68),.5,.3)
+    for a,b in(((-4,-1),(-.95,4)),((1.25,-1),(4,4)),((-.95,-1),(1.25,.62)),((-.95,2.32),(1.25,4))): mesh('wa',[(a[0],1.25,a[1]),(b[0],1.25,a[1]),(b[0],1.25,b[1]),(a[0],1.25,b[1])],[(0,1,2,3)],wal,False)
+    for q in((( 2.32,.07,.07),(.15,1.22,.62)),((2.32,.07,.07),(.15,1.22,2.32)),((.07,.07,1.76),(-.98,1.22,1.47)),((.07,.07,1.76),(1.28,1.22,1.47)),((.045,.05,1.7),(.15,1.22,1.47)),((2.2,.05,.045),(.15,1.22,1.62)),((2.5,.22,.05),(.15,1.16,.58))): rbox(q[0],fr,.012,q[1])
+    BL_=[]; rs=random.Random(4)
+    for k in range(17):
+        w=rs.uniform(.30,.62); h=rs.uniform(.7,1.9); x=-3.0+k*.38; bm_=mat('bld',(.030,.036,.055),.8,.1); rbox((w,.3,h),bm_,.01,(x,3.0-.2*(k%2),.35+h/2-.35)); 
+        for _ in range(int(h*9)): wm_=mat('ww%d'%rs.randrange(3),(1,.8,.45),.5,0,emit=3.,ec=(1,.72,.34)) if not BL_ or len(BL_)<4 else rs.choice(BL_)[0]; q=mesh('ww',[(-.018,0,-.024),(.018,0,-.024),(.018,0,.024),(-.018,0,.024)],[(0,1,2,3)],wm_,False); q.location=(x+rs.uniform(-w*.4,w*.4),2.84-.2*(k%2),.12+rs.uniform(0,h-.15)); (BL_.append((wm_,)) if len(BL_)<4 else None)
+    v,f=ball(24,16,.17); moon=mat('moon',(1,1,1),1,0,emit=5.,ec=(.92,.95,1)); MO=mesh('mo',v,f,moon); sunm=mat('sun',(1,1,1),1,0,emit=14.,ec=(1,.82,.45)); SU=mesh('su',A3(v)*1.35,f,sunm); K1=light((-1.3,-1.6,2.0),26,.8,(1,.82,.60),(0,0,1.45)); K2=light((1.5,-.9,1.7),12,.9,(.45,.62,1),(0,0,1.45)); WL=light((.15,1.1,1.75),40,1.3,(.35,.55,1),(0,0,1.5)); cam.dof.use_dof=True; cam.dof.aperture_fstop=2.4; BG.inputs['Color'].default_value=(.03,.04,.07,1)
+def pose(t):
+    global B
+    if MD=='doc':
+        B=M_.b; M_.update(stand(t,.3,0,-6,1.2),fc(t,.7,0,.05,.75)); B=D_.b; G=stand(t,1.9,1.,6,2.0,'R'); R,P_=D_.update(G,fc(t,2.,1.,.42,.25)); V=np.empty(len(D_.po[0][0].data.vertices)*3,np.float32); D_.po[0][0].data.vertices.foreach_get('co',V); V=V.reshape(-1,3); F=[tuple(p_.vertices) for p_ in D_.po[0][0].data.polygons]; BH=BVHTree.FromPolygons(V.tolist(),F); nk=A3(P_['neck01']); 
+        def fy(x,z): h=BH.ray_cast(Vector((nk[0]+x,-1.5,z)),Vector((0,1,0)))[0]; return (h.y if h else nk[1]-.10)-.0085
+        z0=nk[2]; pts=[(-.052,fy(-.052,z0-.235),z0-.235),(-.060,fy(-.060,z0-.16),z0-.16),(-.066,fy(-.066,z0-.09),z0-.09),(-.070,nk[1]-.045,z0-.005),(-.060,nk[1]+.045,z0+.040),(0,nk[1]+.072,z0+.052),(.060,nk[1]+.045,z0+.040),(.070,nk[1]-.045,z0-.005),(.066,fy(.066,z0-.09),z0-.09),(.060,fy(.060,z0-.16),z0-.16),(.052,fy(.052,z0-.215),z0-.215)]; pts=[(a+(nk[0] if abs(b-nk[1])<.09 or True else 0),b,c) for a,b,c in pts]; ST[0].set(spline(A3(pts),70),.0052); q=[pts[-1],(nk[0]+.050,fy(.050,z0-.27),z0-.27),(nk[0]+.060,fy(.060,z0-.315),z0-.315)]; ST[1].set(spline(A3(q),30),.0050); CP.location=tuple(A3(q[-1])+A3([0,-.004,-.012])); CP.rotation_euler=(math.pi/2,0,0)
+        keys([(a,b_,c_,d,tuple(g_),h_) for a,b_,c_,d,g_,h_ in EV['cam']],t); cam.dof.focus_distance=float(np.linalg.norm(A3(co.location)-A3([.30,-.05,1.5]))); return dict(man=(-.44,0,1.80),doc=(.44,0,1.78),mid=(0,0,1.5))
+    B=M_.b; tk=EV.get('talk',1.); G=stand(t,.3,.5*tk,-8,1.0); R,P_=B.skel(G); hd=A3(P_['head']); Rh=G['head']; ear=hd+Rh@A3([-.140,-.055,-.075]); B.ik(G,'upperarm01.R','lowerarm01.R','wrist.R',ear,(-.55,-.55,-1)); hand(G,'R',Rh@A3([.12,.16,.95]),Rh@A3([1,.20,-.05])); fingers(G,'R',[16,20,24,28],20.); B.aim(G,'upperarm01.L',(.24,-.10,-1),0,'lowerarm01.L'); B.ik(G,'upperarm01.L','lowerarm01.L','wrist.L',hd+A3([-.02,-.21,-.36]),(1.,.1,-.6)); hand(G,'L',(-1,-.05,.12),(0,1,.1)); fingers(G,'L',[22,24,26,30]); M_.update(G,fc(t,.7,.8*tk,.22,.35))
+    from mathutils import Matrix
+    c=hd+Rh@A3([-.094,-.052,.022]); y=Rh@A3([.02,.42,.90]); y/=np.linalg.norm(y); z=Rh@A3([-1,-.12,0]); z-=y*(y@z); z/=np.linalg.norm(z); Mx=np.stack([np.cross(y,z),y,z],1); ph.matrix_world=Matrix.Translation(Vector(c))@Matrix(Mx.tolist()).to_4x4(); scr_.matrix_world=Matrix.Translation(Vector(c-z*.0052))@Matrix(Mx.tolist()).to_4x4(); d=float(np.interp(t,[a for a,_ in EV['sky']],[b for _,b in EV['sky']])); emi(sky,mixc((.012,.026,.085),(.42,.70,1.),d),1.+1.1*d); WL.data.energy=30+130*d; WL.data.color=mixc((.35,.55,1),(1,.93,.80),d); K1.data.energy=20+16*d; K1.data.color=mixc((1,.78,.54),(1,.94,.86),d); BG.inputs['Strength'].default_value=1+3*d; [emi(m[0],None,3.*(1-d)+.05) for m in BL_]; MO.location=(.75,3.1,2.25+1.6*d); SU.location=(.72,3.1,.55+1.62*d); SU.hide_render=d<.03; MO.hide_render=d>.97
+    keys([(a,b_,c_,d_,tuple(g_),h_) for a,b_,c_,d_,g_,h_ in EV['cam']],t); cam.dof.focus_distance=float(np.linalg.norm(A3(co.location)-(hd+A3([0,-.09,.04])))); return dict(head=hd+A3([0,0,.2]),phone=c)
+run(pose)

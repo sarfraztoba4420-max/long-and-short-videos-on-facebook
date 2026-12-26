@@ -1,0 +1,31 @@
+MG,FG=.80,.60; DEC=(3,6,9,14,18); MVS=(5,8,12,16,21)
+bed(112,[(0,[Am,F_],drive),(S[1]-.05,[Am,F_,C_,G_],full),(S[2]-.05,[Am,F_],drive),(w(2,'feel')-.2,[Dm,Am],night),(S[3]-.05,[C_,G_,Am,F_],up),(S[4]-.05,[Dm,Am],slow),(S[5]-.05,[F_,G_,C_,Am],full),(S[6]-.05,[Am,F_,C_,G_],full),(S[7]-.05,[Dm,Am],slow),(S[8]-.05,[F_,G_,C_,Am],full),(S[9]-.05,[Am,F_],drive),(S[10]-.05,[Dm,Am],slow),(S[12]-.05,[F_,G_,C_,Am],full),(S[13]-.05,[C_,G_,Am,F_],up),(S[14]-.05,[Am,F_,C_,G_],drive),(S[15]-.05,[Am,F_],soft),(S[16]-.05,[F_,G_,C_,Am],full),(S[17]-.05,[CM,Am,F_,G_],full),(S[18]-.05,[Am,F_,C_,G_],drive),(S[19]-.05,[Dm,Am],slow),(S[20]-.05,[Dm,Am],slow),(S[21]-.05,[F_,G_,C_,Am],full),(S[22]-.05,[Dm],night),(w(22,'No')-.05,[F_,G_,C_,Am],up),(S[23]-.05,[C_,G_,Am,F_],up),(S[25]-.05,[F_,G_,C_,Am],up)],(0,1,2,3,4,2,3,1))
+swipes(skip={'nk1'},quiet={'wk1','rb2','cp1'})
+ticks(.35,2.5,26,.32); sfx(boom(),.02,.55); sfx(scan(1.2),B['nk1']-.15,.65); sfx(boom(),w(0,'inside')-.05,.6); hb('nk1',1.4,.45)
+[P(w(1,k),420+90*i,.5,(-.3,.3)[i%2]) for i,k in enumerate(('20','30','40','50','60'))]; [sfx(bell(523*2**(i/6),1.0),w(1,k)-.04,.11) for i,k in enumerate(('20','30','40','50','60'))]; [P(B['sp1']+.25+.16*i,460+70*i,.42) for i in range(5)]; sfx(bell(784),w(2,'one')-.04,.17); [sfx(step(),B['gm1']+.12+.5*i,.55,(-.15,.15)[i%2]) for i in range(int(DU['gm1']/.5))]; sfx(power(1.1,320,90),w(2,"won't")-.05,.45)
+for i,l in enumerate(DEC): sfx(boom(),S[l]-.05,.75); sfx(whoosh(.5),S[l]-.32,.6); shimmer(64+2*i,(0,4,7,12),.05,.13,S[l]); [sfx(tick(),S[l]+1.3+.07*k,.28) for k in range(8)]
+for l in MVS: ding(S[l]-.04,.20); sfx(clack(1.4),S[l]-.03,.65); sfx(riser(.6,200,600),S[l]-.62,.28)
+# ---- 20
+hb('rn1',194/60,.55); ticks(w(3,'194')-.3,w(3,'194')+.55,16,.30); sfx(bell(988),w(3,'194')+.5,.18); [sfx(np.sin(2*pi*np.cumsum(np.linspace(180,420,int(.22*SR)))/SR)*np.sin(pi*X(.22)/.22)*.5,B['rb1']+.35+.62*i,.38,.3) for i in range(int(DU['rb1']/.62))]; hb('rb1',97/60,.30)
+sfx(scan(1.3),w(4,'closer')-.4,.5); [sfx(beep(1320,1,.05,.02),B['iv1']+2.2+.45*i,.16) for i in range(int((DU['iv1']-2.3)/.45))]; [P(B['pp4']+.2+.07*i,440+30*i,.28,(-.4,.4)[i%2]) for i in range(6)]; sfx(boom(),w(4,'1')-.04,.65); sfx(bell(440,1.6),w(4,'1')-.02,.20)
+[sfx(glug(),B['tb1']+.2+.16*i,.30) for i in range(5)]; sfx(ting(2600),B['tb1']+1.0,.4); sfx(bell(988),w(5,'19')-.04,.18); [sfx(ting(2100+120*i),w(5,'repeat')+.05+.16*i,.34,(-.4+.2*i)) for i in range(5)]
+# ---- 30
+hb('ag2',1.3,.35); sfx(squish(),w(6,'fatty')-.1,.6); [sfx(squish(),w(6,'fatty')+.15+.22*i,.40,(-.3,.3)[i%2]) for i in range(5)]; sfx(power(1.4,260,130),w(6,'fatty')-.1,.30)
+sfx(boom(),w(7,'1')-.04,.6); sfx(bell(440),w(7,'1'),.18); sfx(boom(),w(7,'1',1)-.04,.5); sfx(bell(523),w(7,'1',1),.18)
+[sfx(clack(1.7),B['fo1']+.9+.42*i,.40) for i in range(5)]; ticks(w(8,'shows')-.3,w(8,'shows')+.75,14,.34); sfx(bell(880),w(8,'shows')+.75,.18); P(w(8,'free'),640)
+# ---- 40
+hb('ag3',1.3,.35); sfx(power(1.0,300,110),w(9,'sneaky')-.1,.40); ticks(B['pp6']+.2,B['pp6']+1.6,18,.26); ding(w(10,'fine')-.03,.12); sfx(boom(),w(10,'2')-.05,.75); sfx(power(1.0,320,100),w(10,'2')-.05,.42); [sfx(pop(380+20*i),w(10,'2')+.06*i,.24,(-.5,.5)[i%2]) for i in range(14)]; sfx(scan(1.2),B['lg1']+.2,.45); [sfx(bell(659,1.0),w(11,'legs')-.1+.2*i,.10,(-.3,.3)[i%2]) for i in range(3)]
+sfx(rumble(DU['ct1'])*.45,B['ct1'],.16); [sfx(beep(880,1,.09,.03),B['ct1']+.5+1.1*i,.12) for i in range(int(DU['ct1']/1.1))]; ticks(w(12,'10')-.1,w(12,'10')+.9,10,.34); ding(w(12,'needles')-.05,.13); [sfx(ting(2300+150*i),w(12,'hard')-.05+.12*i,.36,(-.4,.4)[i%2]) for i in range(6)]
+no(w(13,"don't")-.03); sfx(boom(),w(13,"don't")-.03,.5); P(w(13,'present'),560); sfx(riser(1.0,180,560),w(13,'future')-1.0,.35); sfx(bell(988),w(13,'future')-.03,.18); fol(w(13,'follow')-.10,.45); shimmer(74,(0,4,7,12),.07,.12,w(13,'surprise')-.05)
+# ---- 50
+hb('ag4',1.3,.35); ticks(w(14,'25,000')-.25,w(14,'25,000')+.7,14,.30); sfx(boom(),w(14,'4')-.05,.7); [P(w(14,'4')+.10*i,400+40*i,.42,(-.3,.3)[i%2]) for i in range(4)]; ticks(w(15,'10')-.2,w(15,'later')+.1,12,.32); sfx(bell(440),w(15,'never')-.2,.17)
+[P(w(16,k,j),500+80*i,.5,(-.4+.2*i)) for i,(k,j) in enumerate((('Blood',0),('Cholesterol',0),('Blood',1),('Weight',0),('smoking',0)))]; sfx(inflate(.7),w(16,'Blood')-.05,.30); sfx(filt(nz(.6),2000,9000)*np.exp(-6*X(.6))*.5,w(16,'smoking')+.2,.4)
+ding(w(17,'none')-.04,.14); ticks(w(17,'over')-.1,w(17,'years')+.1,12,.36); shimmer(72,(0,4,7,12,16),.06,.14,w(17,'years')); sfx(power(.9,280,110),w(17,'all')-.1,.35)
+# ---- 60
+hb('hb1',166/60*.7,.55); ticks(w(18,'beaten')-.2,w(18,'2')+.3,26,.32); sfx(bell(880,1.8),w(18,'2')+.3,.24); sfx(boom(),w(18,'2')+.28,.5); sfx(power(1.2,240,140),w(18,'stretched')-.1,.32)
+sfx(scan(1.6),B['el1']+.1,.35); shimmer(76,(0,4,7),.10,.10,w(19,'before')); no(w(19,'barely')-.03); [sfx(clack(1.1+.15*(i%4)),w(19,'frays')-.05+.13*i,.42,(-.5,.5)[i%2]) for i in range(8)]; sfx(power(1.4,220,110),w(19,'Stiffer')-.1,.40); sfx(riser(1.3,120,480),w(19,'climbs')-1.2,.48); sfx(boom(),w(19,'climbs')-.02,.55)
+sfx(boom(),w(20,'7')-.05,.7); [P(w(20,'7')+.08*i,380+30*i,.36,(-.4,.4)[i%2]) for i in range(7)]; sfx(inflate(1.0),B['mo1']+.05,.35); ticks(w(21,'under')-.1,w(21,'control')+.35,20,.34); sfx(power(1.2,520,240),w(21,'under')-.1,.28); sfx(beep(1175,2),w(21,'control')+.4,.22); ding(w(21,'most')-.04,.15)
+# ---- too late?
+sfx(riser(1.0,130,420),w(22,'No')-1.05,.42); sfx(boom(),w(22,'No')-.04,.9); sfx(clack(.4),w(22,'No')-.04,.9); shimmer(72,(0,4,7,12,16),.06,.15,w(22,'No')); sfx(suction(1.1),w(22,'shrink')-.2,.30); shimmer(69,(0,5,9,12),.09,.12,w(22,'thicker')-.05); sfx(bell(784),w(22,'less')-.04,.15)
+[sfx(step(),B['wk1']+.14+.52*i,.55,(-.15,.15)[i%2]) for i in range(int(DU['wk1']/.52))]; birds('wk1',10); ding(w(23,'next')-.04,.13)
+[P(B['sp3']+.05+.10*i,460+60*i,.38,(-.4+.2*i)) for i in range(5)]; [sfx(clack(1.7),w(24,'Comment')+.30+.075*i,.32) for i in range(8)]; sfx(pop(900),w(24,'NO')+.1,.4); fol(w(25,'follow')-.10,.45); [sfx(step(),B['sp4']+t,.8) for t in (Q['sp4'].get('climb',1.8)+.25,Q['sp4'].get('climb',1.8)+.75,Q['sp4'].get('climb',1.8)+1.25)]; crowd(B['sp4']+Q['sp4'].get('climb',1.8)+1.5,2.2,.42); ding(w(25,'know')-.04,.14); sfx(power(.6,300,140),w(25,"won't")-.04,.38); sfx(boom(),w(25,"won't")-.03,.6)

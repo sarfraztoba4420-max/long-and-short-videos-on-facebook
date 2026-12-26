@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/tmp/claude-0/s/403302907423/scratchpad/wk3/hear.py", line 13, in <module>
+    I=json.load(open(f"{re.sub('.*/|[.]mp4','',v) if not v.endswith('.mp4') else os.environ.get('K')}/info.json")); ref=' '.join(x.replace('*','') for l in I for x,_,_ in l['words']); A,B=norm(ref),norm(t); q=difflib.SequenceMatcher(None,A,B,autojunk=False); print(v,'match',round(q.ratio(),3),[(' '.join(A[i:j]),' '.join(B[k_:l])) for o,i,j,k_,l in q.get_opcodes() if o!='equal'])
+                ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'None/info.json'

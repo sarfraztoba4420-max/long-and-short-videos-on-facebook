@@ -1,0 +1,1 @@
+/home/user/YouTube_Pilot/Shorts_3D/2_Four_Hours_Of_Sleep.mp4 match 0.977 [('higher', 'high'), ('change', 'changed'), ('had', ''), ('at', '')]

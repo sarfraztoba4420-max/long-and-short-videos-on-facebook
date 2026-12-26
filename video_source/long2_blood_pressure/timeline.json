@@ -1,0 +1,545 @@
+{
+"shots": [
+{
+"name": "h1",
+"start": 0.0,
+"dur": 4.25,
+"kind": "P",
+"step": 2
+},
+{
+"name": "h2",
+"start": 4.25,
+"dur": 6.54167,
+"kind": "P",
+"step": 2
+},
+{
+"name": "h4",
+"start": 10.79167,
+"dur": 5.16666,
+"kind": "P",
+"step": 3
+},
+{
+"name": "h5",
+"start": 15.95833,
+"dur": 2.95834,
+"kind": "P",
+"step": 3
+},
+{
+"name": "h6",
+"start": 18.91667,
+"dur": 3.33333,
+"kind": "P",
+"step": 2
+},
+{
+"name": "crowd",
+"start": 22.25,
+"dur": 7.25,
+"kind": "crowd",
+"step": 4
+},
+{
+"name": "h8",
+"start": 29.5,
+"dur": 5.0,
+"kind": "P",
+"step": 4
+},
+{
+"name": "w1",
+"start": 34.5,
+"dur": 1.875,
+"kind": "P",
+"step": 2
+},
+{
+"name": "slab1",
+"start": 36.375,
+"dur": 3.45833,
+"kind": "slab",
+"step": 2
+},
+{
+"name": "pulse",
+"start": 39.83333,
+"dur": 14.125,
+"kind": "art",
+"step": 2
+},
+{
+"name": "slab2",
+"start": 53.95833,
+"dur": 5.66667,
+"kind": "slab",
+"step": 2
+},
+{
+"name": "slab3",
+"start": 59.625,
+"dur": 3.08333,
+"kind": "slab",
+"step": 2
+},
+{
+"name": "shut",
+"start": 62.70833,
+"dur": 3.625,
+"kind": "art",
+"step": 2
+},
+{
+"name": "burst",
+"start": 66.33333,
+"dur": 5.5,
+"kind": "art",
+"step": 2
+},
+{
+"name": "osc",
+"start": 71.83333,
+"dur": 4.58334,
+"kind": "slab",
+"step": 2
+},
+{
+"name": "c6",
+"start": 76.41667,
+"dur": 5.5,
+"kind": "P",
+"step": 3
+},
+{
+"name": "f0",
+"start": 81.91667,
+"dur": 2.375,
+"kind": "P",
+"step": 2
+},
+{
+"name": "f1",
+"start": 84.29167,
+"dur": 6.66666,
+"kind": "P",
+"step": 2
+},
+{
+"name": "f2",
+"start": 90.95833,
+"dur": 9.83334,
+"kind": "P",
+"step": 2
+},
+{
+"name": "f3",
+"start": 100.79167,
+"dur": 4.66666,
+"kind": "P",
+"step": 2
+},
+{
+"name": "f4",
+"start": 105.45833,
+"dur": 4.125,
+"kind": "P",
+"step": 2
+},
+{
+"name": "f5",
+"start": 109.58333,
+"dur": 4.0,
+"kind": "P",
+"step": 2
+},
+{
+"name": "f6",
+"start": 113.58333,
+"dur": 5.0,
+"kind": "P",
+"step": 2
+},
+{
+"name": "f7",
+"start": 118.58333,
+"dur": 5.41667,
+"kind": "P",
+"step": 4
+},
+{
+"name": "f8",
+"start": 124.0,
+"dur": 8.45833,
+"kind": "P",
+"step": 4
+},
+{
+"name": "f9",
+"start": 132.45833,
+"dur": 4.83334,
+"kind": "P",
+"step": 2
+},
+{
+"name": "n1",
+"start": 137.29167,
+"dur": 2.16666,
+"kind": "P",
+"step": 3
+},
+{
+"name": "gauge",
+"start": 139.45833,
+"dur": 21.5,
+"kind": "gauge",
+"step": 3
+},
+{
+"name": "n7",
+"start": 160.95833,
+"dur": 10.04167,
+"kind": "P",
+"step": 4
+},
+{
+"name": "body",
+"start": 171.0,
+"dur": 4.04167,
+"kind": "body",
+"step": 3
+},
+{
+"name": "thick",
+"start": 175.04167,
+"dur": 5.41666,
+"kind": "art",
+"step": 2
+},
+{
+"name": "heart",
+"start": 180.45833,
+"dur": 6.25,
+"kind": "heart",
+"step": 2
+},
+{
+"name": "brain",
+"start": 186.70833,
+"dur": 4.70834,
+"kind": "brain",
+"step": 2
+},
+{
+"name": "kidney",
+"start": 191.41667,
+"dur": 1.75,
+"kind": "kidney",
+"step": 2
+},
+{
+"name": "glom",
+"start": 193.16667,
+"dur": 2.33333,
+"kind": "glom",
+"step": 2
+},
+{
+"name": "eye",
+"start": 195.5,
+"dur": 1.5,
+"kind": "eye",
+"step": 2
+},
+{
+"name": "fundus",
+"start": 197.0,
+"dur": 4.58333,
+"kind": "fundus",
+"step": 2
+},
+{
+"name": "body2",
+"start": 201.58333,
+"dur": 3.66667,
+"kind": "body",
+"step": 3
+},
+{
+"name": "l1",
+"start": 205.25,
+"dur": 2.70833,
+"kind": "P",
+"step": 4
+},
+{
+"name": "salt",
+"start": 207.95833,
+"dur": 2.54167,
+"kind": "props",
+"step": 2
+},
+{
+"name": "fluid",
+"start": 210.5,
+"dur": 5.625,
+"kind": "art",
+"step": 2
+},
+{
+"name": "sodium",
+"start": 216.125,
+"dur": 6.25,
+"kind": "props",
+"step": 2
+},
+{
+"name": "trap",
+"start": 222.375,
+"dur": 6.875,
+"kind": "props",
+"step": 2
+},
+{
+"name": "veg",
+"start": 229.25,
+"dur": 4.33333,
+"kind": "props",
+"step": 2
+},
+{
+"name": "walk",
+"start": 233.58333,
+"dur": 5.20834,
+"kind": "walk",
+"step": 2
+},
+{
+"name": "trio",
+"start": 238.79167,
+"dur": 9.83333,
+"kind": "props",
+"step": 2
+},
+{
+"name": "pills",
+"start": 248.625,
+"dur": 3.95833,
+"kind": "props",
+"step": 2
+},
+{
+"name": "relax",
+"start": 252.58333,
+"dur": 2.70834,
+"kind": "art",
+"step": 2
+},
+{
+"name": "kidney2",
+"start": 255.29167,
+"dur": 3.5,
+"kind": "kidney",
+"step": 2
+},
+{
+"name": "l10",
+"start": 258.79167,
+"dur": 8.16666,
+"kind": "P",
+"step": 4
+},
+{
+"name": "e1",
+"start": 266.95833,
+"dur": 6.33334,
+"kind": "P",
+"step": 4
+},
+{
+"name": "e3",
+"start": 273.29167,
+"dur": 3.04166,
+"kind": "P",
+"step": 4
+},
+{
+"name": "e4",
+"start": 276.33333,
+"dur": 10.25,
+"kind": "P",
+"step": 4
+},
+{
+"name": "e5",
+"start": 286.58333,
+"dur": 7.625,
+"kind": "P",
+"step": 4
+},
+{
+"name": "z1",
+"start": 294.20833,
+"dur": 6.95834,
+"kind": "P",
+"step": 4
+},
+{
+"name": "z2",
+"start": 301.16667,
+"dur": 4.58333,
+"kind": "P",
+"step": 4
+},
+{
+"name": "z3",
+"start": 305.75,
+"dur": 5.04167,
+"kind": "P",
+"step": 2
+}
+],
+"starts": {
+"h1": 0.3,
+"h2": 4.361,
+"h3": 6.242,
+"h4": 10.881,
+"h5": 16.046,
+"h6": 19.019,
+"h7": 22.336,
+"h8": 29.607,
+"w1": 34.641,
+"w2": 38.046,
+"w3": 44.624,
+"w4": 47.904,
+"c1": 54.096,
+"c2": 58.817,
+"c3": 64.634,
+"c4": 66.45,
+"c5": 71.954,
+"c6": 76.507,
+"f0": 82.132,
+"f1": 84.373,
+"f2": 91.059,
+"f3": 100.884,
+"f4": 105.548,
+"f5": 109.699,
+"f6": 113.665,
+"f7": 118.663,
+"f8": 124.107,
+"f9": 132.551,
+"n1": 137.39,
+"n2": 139.567,
+"n3": 142.168,
+"n4": 147.268,
+"n5": 152.809,
+"n6": 157.287,
+"n7": 161.067,
+"d1": 171.2,
+"d2": 175.121,
+"d3": 180.539,
+"d4": 186.829,
+"d5": 191.497,
+"d6": 195.59,
+"d7": 201.678,
+"l1": 205.452,
+"l2": 208.04,
+"l3": 216.231,
+"l4": 222.474,
+"l5": 229.341,
+"l6": 233.693,
+"l7": 238.911,
+"l8": 248.733,
+"l9": 252.663,
+"l10": 258.908,
+"e1": 267.192,
+"e2": 269.01,
+"e3": 273.371,
+"e4": 276.451,
+"e5": 286.702,
+"e6": 288.842,
+"z1": 294.46,
+"z2": 301.25,
+"z3": 305.864
+},
+"total": 310.79167,
+"ev": {
+"f1": {
+"bare": 5.461
+},
+"f2": {
+"move": 6.501,
+"level": 8.521
+},
+"f3": {
+"move": 2.572
+},
+"f4": {
+"move": 2.71
+},
+"f5": {
+"move": 2.316
+},
+"f6": {
+"xray": 0.782,
+"empty": 4.032
+},
+"slab3": {
+"shut": 2.252
+},
+"burst": {
+"at": 1.737
+},
+"thick": {
+"grow": 1.579,
+"end": 4.899
+},
+"heart": {
+"cut": 2.081,
+"grow": 3.401,
+"weak": 5.321
+},
+"brain": {
+"open": 0.5,
+"clog": 2.201,
+"burst": 2.841
+},
+"glom": {
+"scar": 0.7
+},
+"fundus": {
+"dmg": 0.5
+},
+"fluid": {
+"more": 1.24,
+"press": 4.18
+},
+"relax": {
+"at": 0.62
+},
+"walk": {},
+"trio": {
+"a": 0,
+"b": 4.099,
+"c": 8.559
+},
+"pills": {
+"med": 2.108
+},
+"trap": {
+"pack": 3.939
+},
+"veg": {
+"vegetables": 0.791,
+"fruit": 1.671,
+"beans": 2.251,
+"nuts": 2.851,
+"whole": 3.311
+},
+"salt": {},
+"sodium": {
+"ideal": 3.766
+}
+}
+}

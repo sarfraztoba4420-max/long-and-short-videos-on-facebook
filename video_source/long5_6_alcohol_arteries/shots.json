@@ -1,0 +1,4710 @@
+{
+"dk1": {
+"v": "dry",
+"py": "x_drink.py",
+"base": "dk1",
+"dur": 4.875,
+"ev": {
+"mode": "put",
+"down": 4.0
+},
+"step": 1,
+"lens": 1.0,
+"sub": []
+},
+"dk2": {
+"v": "dry",
+"py": "x_drink.py",
+"base": "dk2",
+"dur": 1.95833,
+"ev": {
+"mode": "macro"
+},
+"step": 1,
+"lens": 1.0,
+"sub": []
+},
+"or1": {
+"v": "dry",
+"py": "w_body.py",
+"base": "or1",
+"dur": 5.04167,
+"ev": {
+"bpm": 72,
+"still": 0.12,
+"amp": 0,
+"on": {
+"liver": [
+[
+0.11399999999999999,
+0.674
+]
+],
+"heart": [
+[
+0.674,
+1.3339999999999999
+]
+],
+"brain": [
+[
+1.384,
+1.984
+],
+[
+2.2840000000000003,
+9
+]
+]
+},
+"cam": [
+[
+0,
+-24,
+1.9,
+1.35,
+[
+0,
+-0.02,
+1.2
+],
+50
+],
+[
+0.46399999999999997,
+-6,
+1.0,
+1.28,
+[
+-0.02,
+-0.03,
+1.22
+],
+50
+],
+[
+1.024,
+14,
+0.92,
+1.36,
+[
+0.01,
+-0.02,
+1.29
+],
+50
+],
+[
+1.734,
+-34,
+0.92,
+1.74,
+[
+0,
+0,
+1.62
+],
+50
+],
+[
+2.734,
+-8,
+0.78,
+1.72,
+[
+0,
+0,
+1.64
+],
+50
+],
+[
+5.045,
+-20,
+2.0,
+1.35,
+[
+0,
+0,
+1.28
+],
+50
+]
+],
+"SHOTCODE": "\nexec(open('/tmp/claude-0/s/403302907423/scratchpad/lng/pre.py').read().split('def floor(')[0].replace(\"rnd=random.Random(11)\",\"rnd=random.Random(5)\"))\ndef KEYS(K):\n    def f(t,u):\n        a=K[0]; b=K[-1]\n        for p_,q_ in zip(K,K[1:]):\n            if p_[0]<=t<=q_[0]: a,b=p_,q_; break\n        else: a=b=(K[0] if t<K[0][0] else K[-1])\n        k=0 if a is b else sm(t,a[0],b[0]); return orb(a[1]*(1-k)+b[1]*k,a[2]*(1-k)+b[2]*k,a[3]*(1-k)+b[3]*k,tuple(x*(1-k)+y*k for x,y in zip(a[4],b[4])),a[5]*(1-k)+b[5]*k)\n    return f\nCAMS['full']=KEYS([(a,b,c_,d,tuple(g_),h) for a,b,c_,d,g_,h in EV['cam']])\n_b3=open('/tmp/claude-0/s/403302907423/scratchpad/wk3/base.py').read(); exec(_b3[_b3.index('def studio('):_b3.index('def disc(')].replace('def studio(','def studio3(')); studio3((.026,.088,.165),(.004,.014,.032),.52,(.95,1.1))\n_p3=open('/tmp/claude-0/s/403302907423/scratchpad/lng/pre.py').read(); exec(_p3[_p3.index('def floor('):])\nfor o_ in sc.objects:\n    if o_.name.split('.')[0]=='floor' or ('still' in EV and o_.name.split('.')[0] in('bars','rail')): o_.hide_render=True\nif 'still' not in EV: floor((.010,.026,.055),.30,z=-.001,fade=(3.0,7.5))\nW0_=lambda V:wfix(V,0); one=lambda i:(lambda q:(q[0],q[1],W0_(q[0])))(prt(i))\ndef onoff(t,L,d=.18):      # how strongly something is lit: L = [[from, to], ...]\n    return max([sm(t,a-.06,a+d)*(1-sm(t,b-.10,b+.15)) for a,b in L]+[0.])\nP(livm)['Emission Color'].default_value=(1,.28,.06,1)\n_pose0=pose; EXTRA=[]\ndef pose(t):\n    r=_pose0(t); b=float(wave(t*EV.get('bpm',72)/60)); on=EV.get('on',{})\n    if 'liver' in on: k=onoff(t,on['liver']); P(livm)['Emission Strength'].default_value=(.55+.25*math.sin(t*5))*k; P(livm)['Alpha'].default_value=.75+.25*k\n    if 'heart' in on: P(heartm)['Emission Strength'].default_value=.45+.9*b+2.0*onoff(t,on['heart'])*(.5+.5*b)\n    if 'brain' in on: P(brm)['Emission Strength'].default_value=.06+(.75+.25*math.sin(t*5))*onoff(t,on['brain'])\n    if 'art' in on: setph(art,t*EV.get('bpm',72)/60*.9,1+EV.get('artgain',1.7)*onoff(t,on['art']))\n    for f in EXTRA: r|=(f(t,r) or {})\n    return r\n"
+},
+"step": 2,
+"lens": 1.0,
+"sub": []
+},
+"cd1": {
+"v": "dry",
+"py": "x_days.py",
+"base": "cd1",
+"dur": 9.20833,
+"ev": {
+"step": 0.045,
+"on": [
+[
+0.663,
+[
+1
+],
+"y"
+],
+[
+1.823,
+[
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14
+],
+"y"
+],
+[
+4.773000000000001,
+[
+2,
+3
+],
+"r"
+],
+[
+7.683000000000001,
+[
+1
+],
+"g"
+]
+],
+"cam": [
+[
+0,
+-24,
+9.0,
+1.6,
+[
+-2.4,
+0,
+1.0
+],
+50
+],
+[
+1.063,
+-12,
+7.2,
+1.6,
+[
+-3.0,
+0,
+1.3
+],
+50
+],
+[
+3.5829999999999997,
+-6,
+12.4,
+0.4,
+[
+-1.2,
+0,
+-0.2
+],
+50
+],
+[
+5.123,
+8,
+5.6,
+2.4,
+[
+-2.4,
+0,
+1.8
+],
+50
+],
+[
+6.523,
+4,
+4.8,
+2.4,
+[
+-2.3,
+0,
+1.85
+],
+50
+],
+[
+8.233,
+-6,
+3.6,
+2.5,
+[
+-3.7,
+0,
+2.2
+],
+50
+],
+[
+9.211666666666666,
+-2,
+2.6,
+2.45,
+[
+-3.45,
+0,
+2.26
+],
+50
+]
+]
+},
+"step": 2,
+"lens": 1.0,
+"sub": []
+},
+"lv1": {
+"v": "dry",
+"py": "w_body.py",
+"base": "lv1",
+"dur": 2.625,
+"ev": {
+"bpm": 72,
+"still": 0.12,
+"amp": 0,
+"on": {
+"liver": [
+[
+0.3,
+9
+]
+]
+},
+"cam": [
+[
+0.0,
+-26,
+1.7,
+1.3,
+[
+0,
+-0.02,
+1.2
+],
+50
+],
+[
+2.628,
+-4,
+0.86,
+1.27,
+[
+-0.03,
+-0.03,
+1.22
+],
+50
+]
+],
+"SHOTCODE": "\nexec(open('/tmp/claude-0/s/403302907423/scratchpad/lng/pre.py').read().split('def floor(')[0].replace(\"rnd=random.Random(11)\",\"rnd=random.Random(5)\"))\ndef KEYS(K):\n    def f(t,u):\n        a=K[0]; b=K[-1]\n        for p_,q_ in zip(K,K[1:]):\n            if p_[0]<=t<=q_[0]: a,b=p_,q_; break\n        else: a=b=(K[0] if t<K[0][0] else K[-1])\n        k=0 if a is b else sm(t,a[0],b[0]); return orb(a[1]*(1-k)+b[1]*k,a[2]*(1-k)+b[2]*k,a[3]*(1-k)+b[3]*k,tuple(x*(1-k)+y*k for x,y in zip(a[4],b[4])),a[5]*(1-k)+b[5]*k)\n    return f\nCAMS['full']=KEYS([(a,b,c_,d,tuple(g_),h) for a,b,c_,d,g_,h in EV['cam']])\n_b3=open('/tmp/claude-0/s/403302907423/scratchpad/wk3/base.py').read(); exec(_b3[_b3.index('def studio('):_b3.index('def disc(')].replace('def studio(','def studio3(')); studio3((.026,.088,.165),(.004,.014,.032),.52,(.95,1.1))\n_p3=open('/tmp/claude-0/s/403302907423/scratchpad/lng/pre.py').read(); exec(_p3[_p3.index('def floor('):])\nfor o_ in sc.objects:\n    if o_.name.split('.')[0]=='floor' or ('still' in EV and o_.name.split('.')[0] in('bars','rail')): o_.hide_render=True\nif 'still' not in EV: floor((.010,.026,.055),.30,z=-.001,fade=(3.0,7.5))\nW0_=lambda V:wfix(V,0); one=lambda i:(lambda q:(q[0],q[1],W0_(q[0])))(prt(i))\ndef onoff(t,L,d=.18):      # how strongly something is lit: L = [[from, to], ...]\n    return max([sm(t,a-.06,a+d)*(1-sm(t,b-.10,b+.15)) for a,b in L]+[0.])\nP(livm)['Emission Color'].default_value=(1,.28,.06,1)\n_pose0=pose; EXTRA=[]\ndef pose(t):\n    r=_pose0(t); b=float(wave(t*EV.get('bpm',72)/60)); on=EV.get('on',{})\n    if 'liver' in on: k=onoff(t,on['liver']); P(livm)['Emission Strength'].default_value=(.55+.25*math.sin(t*5))*k; P(livm)['Alpha'].default_value=.75+.25*k\n    if 'heart' in on: P(heartm)['Emission Strength'].default_value=.45+.9*b+2.0*onoff(t,on['heart'])*(.5+.5*b)\n    if 'brain' in on: P(brm)['Emission Strength'].default_value=.06+(.75+.25*math.sin(t*5))*onoff(t,on['brain'])\n    if 'art' in on: setph(art,t*EV.get('bpm',72)/60*.9,1+EV.get('artgain',1.7)*onoff(t,on['art']))\n    for f in EXTRA: r|=(f(t,r) or {})\n    return r\n"
+},
+"step": 2,
+"lens": 1.0,
+"sub": []
+},
+"br1": {
+"v": "dry",
+"py": "x_drink.py",
+"base": "br1",
+"dur": 3.41667,
+"ev": {
+"mode": "bar",
+"rate": 1.25,
+"t0": 0.05
+},
+"step": 2,
+"lens": 1.0,
+"sub": []
+},
+"cf1": {
+"v": "dry",
+"py": "x_drink.py",
+"base": "cf1",
+"dur": 3.41667,
+"ev": {
+"mode": "mug",
+"cup": 0.127,
+"time": 2.147,
+"rate": 2.2,
+"h0": 3
+},
+"step": 1,
+"lens": 1.0,
+"sub": []
+},
+"ce1": {
+"v": "dry",
+"py": "x_cell.py",
+"base": "ce1",
+"dur": 5.375,
+"ev": {
+"mode": "tox",
+"t_in": -0.6,
+"toxic": 4.07,
+"cam": [
+[
+0.0,
+-20,
+15.5,
+0.6,
+[
+0,
+0.1,
+0.2
+],
+50
+],
+[
+2.689,
+-4,
+12.0,
+0.4,
+[
+0,
+0.1,
+0.2
+],
+50
+],
+[
+5.378,
+14,
+9.6,
+0.3,
+[
+0,
+0.1,
+0.2
+],
+50
+]
+]
+},
+"step": 2,
+"lens": 1.0,
+"sub": [],
+"roll": 90
+},
+"ce2": {
+"v": "dry",
+"py": "x_cell.py",
+"base": "ce2",
+"dur": 6.58333,
+"ev": {
+"mode": "tox",
+"t_in": -9,
+"toxic": -9,
+"damage": 2.041,
+"races": 4.341,
+"cam": [
+[
+0.0,
+12,
+8.6,
+0.7,
+[
+0,
+0.1,
+0.3
+],
+50
+],
+[
+2.766,
+-10,
+6.4,
+0.5,
+[
+0,
+0.1,
+0.3
+],
+50
+],
+[
+6.587,
+14,
+8.6,
+0.5,
+[
+0,
+0.1,
+0.3
+],
+50
+]
+]
+},
+"step": 2,
+"lens": 1.0,
+"sub": [],
+"roll": 90
+},
+"th1": {
+"v": "dry",
+"py": "x_drink.py",
+"base": "th1",
+"dur": 2.5,
+"ev": {
+"mode": "water"
+},
+"step": 1,
+"lens": 1.0,
+"sub": []
+},
+"kd1": {
+"v": "dry",
+"py": "w_body.py",
+"base": "kd1",
+"dur": 6.5,
+"ev": {
+"bpm": 72,
+"still": 0.12,
+"amp": 0,
+"go": 4.272,
+"cam": [
+[
+0.0,
+-20,
+1.35,
+1.15,
+[
+0,
+-0.02,
+1.05
+],
+50
+],
+[
+2.926,
+-4,
+0.84,
+1.13,
+[
+0,
+-0.02,
+1.06
+],
+50
+],
+[
+6.503,
+16,
+0.92,
+0.98,
+[
+0,
+-0.02,
+0.96
+],
+50
+]
+],
+"SHOTCODE": "\nexec(open('/tmp/claude-0/s/403302907423/scratchpad/lng/pre.py').read().split('def floor(')[0].replace(\"rnd=random.Random(11)\",\"rnd=random.Random(5)\"))\ndef KEYS(K):\n    def f(t,u):\n        a=K[0]; b=K[-1]\n        for p_,q_ in zip(K,K[1:]):\n            if p_[0]<=t<=q_[0]: a,b=p_,q_; break\n        else: a=b=(K[0] if t<K[0][0] else K[-1])\n        k=0 if a is b else sm(t,a[0],b[0]); return orb(a[1]*(1-k)+b[1]*k,a[2]*(1-k)+b[2]*k,a[3]*(1-k)+b[3]*k,tuple(x*(1-k)+y*k for x,y in zip(a[4],b[4])),a[5]*(1-k)+b[5]*k)\n    return f\nCAMS['full']=KEYS([(a,b,c_,d,tuple(g_),h) for a,b,c_,d,g_,h in EV['cam']])\n_b3=open('/tmp/claude-0/s/403302907423/scratchpad/wk3/base.py').read(); exec(_b3[_b3.index('def studio('):_b3.index('def disc(')].replace('def studio(','def studio3(')); studio3((.026,.088,.165),(.004,.014,.032),.52,(.95,1.1))\n_p3=open('/tmp/claude-0/s/403302907423/scratchpad/lng/pre.py').read(); exec(_p3[_p3.index('def floor('):])\nfor o_ in sc.objects:\n    if o_.name.split('.')[0]=='floor' or ('still' in EV and o_.name.split('.')[0] in('bars','rail')): o_.hide_render=True\nif 'still' not in EV: floor((.010,.026,.055),.30,z=-.001,fade=(3.0,7.5))\nW0_=lambda V:wfix(V,0); one=lambda i:(lambda q:(q[0],q[1],W0_(q[0])))(prt(i))\ndef onoff(t,L,d=.18):      # how strongly something is lit: L = [[from, to], ...]\n    return max([sm(t,a-.06,a+d)*(1-sm(t,b-.10,b+.15)) for a,b in L]+[0.])\nP(livm)['Emission Color'].default_value=(1,.28,.06,1)\n_pose0=pose; EXTRA=[]\ndef pose(t):\n    r=_pose0(t); b=float(wave(t*EV.get('bpm',72)/60)); on=EV.get('on',{})\n    if 'liver' in on: k=onoff(t,on['liver']); P(livm)['Emission Strength'].default_value=(.55+.25*math.sin(t*5))*k; P(livm)['Alpha'].default_value=.75+.25*k\n    if 'heart' in on: P(heartm)['Emission Strength'].default_value=.45+.9*b+2.0*onoff(t,on['heart'])*(.5+.5*b)\n    if 'brain' in on: P(brm)['Emission Strength'].default_value=.06+(.75+.25*math.sin(t*5))*onoff(t,on['brain'])\n    if 'art' in on: setph(art,t*EV.get('bpm',72)/60*.9,1+EV.get('artgain',1.7)*onoff(t,on['art']))\n    for f in EXTRA: r|=(f(t,r) or {})\n    return r\n\nkidm=mat('kid',(.46,.06,.05),.32,.7,.25,60,bd=.003,emit=.25,ec=(1,.22,.10)); mk([one('FMA7204'),one('FMA7205')],kidm,'kidneys'); bladm=mat('blad',(1,.72,.30),.25,.8,emit=.10,ec=(1,.72,.12),alpha=.55); blo=mk([one('FMA15900')],bladm,'bladder'); BI=len(SK_)-1; BLV=SK_[BI][1].copy(); BLC=BLV.mean(0)*A3([1,1,0])+A3([0,0,BLV[:,2].min()])\nuret=flowmat('uret',(1,.80,.30),(1,.78,.10),9.,.35,2.6); \nfor i in('FMA15571','FMA15572'): V,F=prt(i); o=mesh('ureter',V*K,F.tolist(),uret); a=o.data.attributes.new('s','FLOAT','POINT'); a.data.foreach_set('value',((130-V[:,2])*K).astype(np.float32)); add(o,V,W0_(V))\nDRP=Batch('drops',*ball(10,8,.0021),60,mat('drp',(1,.86,.35),.15,.9,emit=.9,ec=(1,.80,.15))); UC=[]      # drops of water running down both ureters into the bladder\nfor i in('FMA15571','FMA15572'):\n    V=prt(i)[0]; zz=np.linspace(V[:,2].max()-.3,V[:,2].min()+.3,26); UC.append(np.array([V[np.abs(V[:,2]-z)<.9].mean(0) for z in zz]))\nOFF=[None]\ndef _kid(t,r):\n    g=sm(t,EV['go']-.1,EV['go']+.5); q=(np.arange(60)/60*2+t*(.35+1.25*g))%1; X=[]\n    for j in range(60): C=UC[j%2]; f=q[j]*25; i=min(24,int(f)); X.append(C[i]+(C[i+1]-C[i])*(f-i))\n    X=A3(X); sh=A3(r['kidR_'])*0; DRP.set(np.eye(3)[None]*(np.sin(np.pi*np.clip(q,.02,.98))**.4*(.7+.6*g))[:,None,None],(X+OFFS(t))*K); setph(uret,t*(1.0+1.6*g),.6+1.3*g); f=.55+.45*sm(t,EV['go'],T); SK_[BI]=(SK_[BI][0],BLC+(BLV-BLC)*np.array([f,f,f]),SK_[BI][2]); P(kidm)['Emission Strength'].default_value=.25+.55*(.5+.5*math.sin(t*4)); return {}\ndef OFFS(t):\n    G=rig(EV['still'],0); z=lbs(SOLE[0],SOLE[1],G)[:,2].min(); return A3([0,OY,-z])\n_pl=place\ndef place(ph,amp=1.,beat=0.,breath=0.):\n    r=_pl(ph,amp,beat,breath); o_=OFFS(0); r|=dict(kidL=(A3([6.6,-9,107])+o_)*K,kidR=(A3([-6.6,-9,106])+o_)*K,kidR_=(0,0,0),bladder=(A3([0,-12,82])+o_)*K,ureter=(A3([3.4,-9,95])+o_)*K,adr=(A3([0,-10,152])+o_)*K); return r\nEXTRA.append(_kid); P(gutm)['Alpha'].default_value=.0; only(gut=False,muscles=False,coronaries=False); P(livm)['Alpha'].default_value=.30; P(shm)['Alpha'].default_value=.16; P(thor)['Alpha'].default_value=.10; only(gut=False,hem=False)\n"
+},
+"step": 2,
+"lens": 1.0,
+"sub": []
+},
+"nt1": {
+"v": "dry",
+"py": "x_bed.py",
+"base": "nt1",
+"dur": 7.83333,
+"ev": {
+"mode": "heart",
+"r0": 96,
+"cam": [
+[
+0.0,
+9,
+58,
+2.0,
+[
+0.05,
+-0.24,
+-0.04
+],
+50
+],
+[
+3.291,
+-8,
+62,
+1.0,
+[
+0,
+0.02,
+0
+],
+50
+],
+[
+7.837,
+8,
+60,
+0.72,
+[
+0,
+0.02,
+0
+],
+50
+]
+]
+},
+"step": 2,
+"lens": 1.0,
+"sub": []
+},
+"nt2": {
+"v": "dry",
+"py": "x_bed.py",
+"base": "nt2",
+"dur": 2.45833,
+"ev": {
+"mode": "heart",
+"r0": 96,
+"r1": 58,
+"slow": 0.35,
+"cam": [
+[
+0.0,
+8,
+60,
+0.72,
+[
+0,
+0.02,
+0
+],
+50
+],
+[
+2.462,
+-6,
+58,
+1.15,
+[
+0,
+-0.05,
+0
+],
+50
+]
+]
+},
+"step": 2,
+"lens": 1.0,
+"sub": []
+},
+"cd2": {
+"v": "dry",
+"py": "x_days.py",
+"base": "cd2",
+"dur": 3.29167,
+"ev": {
+"on": [
+[
+-3,
+[
+1
+],
+"g"
+],
+[
+0.24399999999999997,
+[
+2
+],
+"r"
+],
+[
+0.7040000000000001,
+[
+3
+],
+"r"
+]
+],
+"cam": [
+[
+0.0,
+-16,
+7.4,
+2.2,
+[
+-2.8,
+0,
+1.7
+],
+50
+],
+[
+3.295,
+6,
+5.0,
+2.35,
+[
+-2.3,
+0,
+1.85
+],
+50
+]
+]
+},
+"step": 2,
+"lens": 1.0,
+"sub": []
+},
+"pd1": {
+"v": "dry",
+"py": "x_pedal.py",
+"base": "pd1",
+"dur": 11.125,
+"ev": {
+"brake": [
+[
+0,
+0
+],
+[
+1.06,
+0
+],
+[
+1.46,
+1
+],
+[
+7.0200000000000005,
+1
+],
+[
+7.32,
+0
+]
+],
+"gas": [
+[
+0,
+0.15
+],
+[
+2.93,
+0.15
+],
+[
+6.27,
+1
+],
+[
+20,
+1
+]
+],
+"heat": [
+[
+0,
+0
+],
+[
+1.41,
+0
+],
+[
+2.11,
+-1
+],
+[
+2.93,
+-1
+],
+[
+5.949999999999999,
+-0.1
+],
+[
+7.07,
+0
+],
+[
+7.99,
+0.55
+],
+[
+9.69,
+1
+],
+[
+20,
+1
+]
+],
+"lift": [
+[
+0,
+0
+],
+[
+7.220000000000001,
+0
+],
+[
+7.94,
+1
+],
+[
+20,
+1
+]
+],
+"cam": [
+[
+0,
+-52,
+2.25,
+0.88,
+[
+0,
+-0.1,
+0.53
+],
+50
+],
+[
+1.91,
+-34,
+1.45,
+0.62,
+[
+-0.02,
+-0.42,
+0.4
+],
+50
+],
+[
+3.23,
+-40,
+1.95,
+0.8,
+[
+0,
+-0.12,
+0.52
+],
+50
+],
+[
+6.569999999999999,
+-26,
+1.4,
+0.6,
+[
+0.06,
+-0.45,
+0.38
+],
+50
+],
+[
+7.17,
+-32,
+1.85,
+0.8,
+[
+0,
+-0.16,
+0.52
+],
+50
+],
+[
+9.889999999999999,
+-14,
+1.55,
+0.95,
+[
+0,
+0.02,
+0.66
+],
+50
+],
+[
+11.128333333333334,
+-4,
+1.35,
+0.95,
+[
+0,
+0.05,
+0.7
+],
+50
+]
+]
+},
+"step": 2,
+"lens": 1.0,
+"sub": []
+},
+"hd1": {
+"v": "dry",
+"py": "x_drink.py",
+"base": "hd1",
+"dur": 3.58333,
+"ev": {
+"mode": "shake",
+"face": 1.665
+},
+"step": 1,
+"lens": 1.0,
+"sub": []
+},
+"sz1": {
+"v": "dry",
+"py": "x_storm.py",
+"base": "sz1",
+"dur": 4.45833,
+"ev": {
+"hit": 2.058,
+"cam": [
+[
+0.0,
+52,
+6.6,
+8.7,
+[
+0,
+-0.05,
+8.15
+],
+50
+],
+[
+4.462,
+84,
+4.7,
+8.6,
+[
+0,
+0,
+8.35
+],
+50
+]
+]
+},
+"step": 1,
+"lens": 1.0,
+"sub": []
+},
+"ph1": {
+"v": "dry",
+"py": "x_person.py",
+"base": "ph1",
+"dur": 4.0,
+"ev": {
+"mode": "doc",
+"cam": [
+[
+0.0,
+-16,
+2.35,
+1.55,
+[
+0,
+0,
+1.44
+],
+50
+],
+[
+4.003,
+8,
+1.62,
+1.55,
+[
+0.12,
+0,
+1.5
+],
+50
+]
+]
+},
+"step": 2,
+"lens": 1.0,
+"sub": []
+},
+"ph2": {
+"v": "dry",
+"py": "x_person.py",
+"base": "ph2",
+"dur": 5.04167,
+"ev": {
+"mode": "phone",
+"sky": [
+[
+0,
+0
+],
+[
+3.477,
+0
+],
+[
+3.977,
+1
+],
+[
+4.147,
+1
+],
+[
+4.647,
+0
+]
+],
+"cam": [
+[
+0.0,
+-18,
+1.45,
+1.6,
+[
+0.24,
+0,
+1.52
+],
+50
+],
+[
+5.045,
+6,
+1.65,
+1.58,
+[
+0.22,
+0,
+1.5
+],
+50
+]
+]
+},
+"step": 2,
+"lens": 1.0,
+"sub": []
+},
+"rm1": {
+"v": "dry",
+"py": "x_bed.py",
+"base": "rm1",
+"dur": 7.5,
+"ev": {
+"mode": "rem",
+"r0": 60,
+"xray": 0,
+"rem": 3.6340000000000003,
+"cam": [
+[
+0.0,
+24,
+42,
+1.0,
+[
+0,
+-0.02,
+0.06
+],
+50
+],
+[
+3.377,
+14,
+50,
+0.62,
+[
+0,
+0,
+0.07
+],
+50
+],
+[
+7.503,
+2,
+56,
+0.46,
+[
+0,
+0,
+0.07
+],
+50
+]
+]
+},
+"step": 2,
+"lens": 1.0,
+"sub": []
+},
+"pp1": {
+"v": "dry",
+"py": "x_crowd.py",
+"base": "pp1",
+"dur": 7.375,
+"ev": {
+"block": [
+[
+"mix",
+10,
+10,
+0,
+0,
+0.7,
+1
+]
+],
+"on": [
+[
+4.317,
+[
+0,
+1,
+2,
+3,
+4,
+5,
+6
+],
+"g"
+]
+],
+"step": 0.09,
+"dim": 4.917,
+"cam": [
+[
+0.0,
+-20,
+5.4,
+1.6,
+[
+-1.4,
+0,
+1.05
+],
+50
+],
+[
+3.689,
+-4,
+7.4,
+1.4,
+[
+0,
+0,
+1.0
+],
+50
+],
+[
+7.378,
+8,
+6.7,
+1.3,
+[
+0,
+0,
+1.0
+],
+50
+]
+]
+},
+"step": 2,
+"lens": 1.0,
+"sub": []
+},
+"wn1": {
+"v": "dry",
+"py": "x_food.py",
+"base": "wn1",
+"dur": 4.33333,
+"ev": {
+"mode": "wine",
+"two": 1.4180000000000001,
+"many": 2.768
+},
+"step": 2,
+"lens": 1.0,
+"sub": []
+},
+"bg1": {
+"v": "dry",
+"py": "x_food.py",
+"base": "bg1",
+"dur": 5.70833,
+"ev": {
+"mode": "burger",
+"first": 0.5,
+"last": 4.182
+},
+"step": 1,
+"lens": 1.0,
+"sub": []
+},
+"cd3": {
+"v": "dry",
+"py": "x_days.py",
+"base": "cd3",
+"dur": 6.625,
+"ev": {
+"step": 0.05,
+"on": [
+[
+-3,
+[
+1
+],
+"g"
+],
+[
+0.05,
+[
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14
+],
+"g"
+],
+[
+3.057,
+[
+15
+],
+"y"
+]
+],
+"cam": [
+[
+0.0,
+-18,
+12.0,
+1.2,
+[
+1.8,
+0,
+0.1
+],
+50
+],
+[
+3.314,
+-4,
+11.0,
+0.8,
+[
+1.7,
+0,
+0.2
+],
+50
+],
+[
+6.628,
+6,
+7.6,
+0.8,
+[
+1.5,
+0,
+0.4
+],
+50
+]
+]
+},
+"step": 2,
+"lens": 1.0,
+"sub": []
+},
+"lw1": {
+"v": "dry",
+"py": "x_liver.py",
+"base": "lw1",
+"dur": 2.29167,
+"ev": {
+"f0": 0,
+"f1": 0,
+"k0": 0,
+"k1": 1,
+"cam": [
+[
+0.0,
+-34,
+10.4,
+1.4,
+[
+0,
+0,
+0
+],
+50
+],
+[
+2.295,
+-14,
+8.4,
+0.8,
+[
+0,
+0,
+0
+],
+50
+]
+]
+},
+"step": 2,
+"lens": 1.0,
+"sub": []
+},
+"fc1": {
+"v": "dry",
+"py": "x_cell.py",
+"base": "fc1",
+"dur": 3.5,
+"ev": {
+"mode": "fat",
+"fat0": 0,
+"fat1": 1,
+"k0": 1.071,
+"k1": 3.1533333333333333,
+"cam": [
+[
+0.0,
+-18,
+13,
+0.6,
+[
+0,
+0.1,
+0.2
+],
+50
+],
+[
+3.503,
+8,
+9.2,
+0.3,
+[
+0,
+0.1,
+0.2
+],
+50
+]
+]
+},
+"step": 2,
+"lens": 1.0,
+"sub": [],
+"roll": 90
+},
+"lw2": {
+"v": "dry",
+"py": "x_liver.py",
+"base": "lw2",
+"dur": 2.25,
+"ev": {
+"f0": 0,
+"f1": 1,
+"k0": 0.1,
+"k1": 1.6,
+"ghost": 1,
+"cam": [
+[
+0.0,
+-18,
+9.0,
+1.0,
+[
+0,
+0,
+0
+],
+50
+],
+[
+2.253,
+-2,
+8.6,
+0.7,
+[
+0,
+0,
+0
+],
+50
+]
+]
+},
+"step": 2,
+"lens": 1.0,
+"sub": []
+},
+"fc2": {
+"v": "dry",
+"py": "x_cell.py",
+"base": "fc2",
+"dur": 4.45833,
+"ev": {
+"mode": "fat",
+"fat0": 1,
+"fat1": 0,
+"k0": 3.412,
+"k1": 4.261666666666667,
+"cam": [
+[
+0.0,
+14,
+9.4,
+0.4,
+[
+0,
+0.1,
+0.2
+],
+50
+],
+[
+4.462,
+-14,
+11.0,
+0.5,
+[
+0,
+0.1,
+0.2
+],
+50
+]
+]
+},
+"step": 2,
+"lens": 1.0,
+"sub": [],
+"roll": 90
+},
+"lw3": {
+"v": "dry",
+"py": "x_liver.py",
+"base": "lw3",
+"dur": 3.0,
+"ev": {
+"f0": 1,
+"f1": 0,
+"k0": 0.05,
+"k1": 1.7,
+"ghost": 1,
+"cam": [
+[
+0.0,
+-4,
+8.8,
+0.8,
+[
+0,
+0,
+0
+],
+50
+],
+[
+3.003,
+18,
+8.4,
+1.0,
+[
+0,
+0,
+0
+],
+50
+]
+]
+},
+"step": 2,
+"lens": 1.0,
+"sub": []
+},
+"sc1": {
+"v": "dry",
+"py": "x_cell.py",
+"base": "sc1",
+"dur": 7.66667,
+"ev": {
+"mode": "scar",
+"fat0": 1,
+"fat1": 0,
+"k0": 1.191,
+"k1": 1.991,
+"scars": 2.691,
+"cam": [
+[
+0.0,
+14,
+12.5,
+0.6,
+[
+0,
+0.1,
+0.2
+],
+50
+],
+[
+3.452,
+-2,
+8.2,
+0.4,
+[
+-0.6,
+0,
+0.4
+],
+50
+],
+[
+7.67,
+-12,
+10.5,
+0.3,
+[
+0,
+0.1,
+0.2
+],
+50
+]
+]
+},
+"step": 2,
+"lens": 1.0,
+"sub": [],
+"roll": 90
+},
+"cx1": {
+"v": "dry",
+"py": "x_ctx.py",
+"base": "cx1",
+"dur": 10.5,
+"ev": {
+"open": 0.3,
+"lay": 5.577,
+"grow": 6.497,
+"fast": 8.057,
+"cam": [
+[
+0,
+-38,
+30,
+7,
+[
+0,
+-1,
+0
+],
+50
+],
+[
+1.6,
+-10,
+23,
+3,
+[
+0,
+-1.9,
+0.2
+],
+50
+],
+[
+5.177,
+8,
+20,
+2,
+[
+0,
+-1.9,
+0.2
+],
+50
+],
+[
+6.997,
+14,
+13.5,
+4,
+[
+2.6,
+-1.9,
+2.6
+],
+50
+],
+[
+8.357000000000001,
+2,
+11.4,
+3.2,
+[
+3.0,
+-1.9,
+3.0
+],
+50
+],
+[
+10.503333333333334,
+-10,
+12.6,
+3.2,
+[
+2.6,
+-1.9,
+2.6
+],
+50
+]
+]
+},
+"step": 2,
+"lens": 1.0,
+"sub": []
+},
+"pp2": {
+"v": "dry",
+"py": "x_crowd.py",
+"base": "pp2",
+"dur": 6.54167,
+"ev": {
+"live": 0,
+"block": [
+[
+"mix",
+94,
+13,
+-4.6,
+0,
+0.66,
+0.85
+],
+[
+"mix",
+47,
+7,
+5.2,
+0,
+0.66,
+0.85
+]
+],
+"on": [
+[
+2.107,
+[
+0,
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16,
+17,
+18,
+19,
+20,
+21,
+22,
+23,
+24,
+25,
+26,
+27,
+28,
+29,
+30,
+31,
+32,
+33,
+34,
+35,
+36,
+37,
+38,
+39,
+40,
+41,
+42,
+43,
+44,
+45,
+46,
+47,
+48,
+49,
+50,
+51,
+52,
+53,
+54,
+55,
+56,
+57,
+58,
+59,
+60,
+61,
+62,
+63,
+64,
+65,
+66,
+67,
+68,
+69,
+70,
+71,
+72,
+73,
+74,
+75,
+76,
+77,
+78,
+79,
+80,
+81,
+82,
+83,
+84,
+85,
+86,
+87,
+88,
+89,
+90,
+91,
+92,
+93
+],
+"g"
+],
+[
+4.487,
+[
+94,
+95,
+96,
+97,
+98,
+99,
+100,
+101,
+102,
+103,
+104,
+105,
+106,
+107,
+108,
+109,
+110,
+111,
+112,
+113,
+114,
+115,
+116,
+117,
+118,
+119,
+120,
+121,
+122,
+123,
+124,
+125,
+126,
+127,
+128,
+129,
+130,
+131,
+132,
+133,
+134,
+135,
+136,
+137,
+138,
+139,
+140
+],
+"r"
+]
+],
+"step": 0.008,
+"cam": [
+[
+0.0,
+-20,
+12.5,
+3.4,
+[
+-4.4,
+2.4,
+0.9
+],
+50
+],
+[
+2.945,
+-8,
+13.0,
+3.6,
+[
+-3.6,
+2.4,
+0.9
+],
+50
+],
+[
+6.545,
+6,
+17.5,
+4.6,
+[
+0.2,
+2.4,
+0.7
+],
+50
+]
+]
+},
+"step": 2,
+"lens": 1.0,
+"sub": []
+},
+"ar1": {
+"v": "dry",
+"py": "w_body.py",
+"base": "ar1",
+"dur": 9.45833,
+"ev": {
+"bpm": 72,
+"still": 0.12,
+"amp": 0,
+"on": {
+"art": [
+[
+0.2,
+9.9
+]
+],
+"liver": [
+[
+3.096,
+9.9
+]
+]
+},
+"cam": [
+[
+0.0,
+-30,
+2.6,
+1.25,
+[
+-0.28,
+-0.02,
+1.15
+],
+50
+],
+[
+3.312,
+-10,
+1.85,
+1.35,
+[
+-0.34,
+-0.02,
+1.25
+],
+50
+],
+[
+6.623,
+10,
+1.55,
+1.2,
+[
+-0.3,
+-0.02,
+1.14
+],
+50
+],
+[
+9.462,
+-4,
+2.0,
+1.25,
+[
+-0.34,
+-0.02,
+1.18
+],
+50
+]
+],
+"SHOTCODE": "\nexec(open('/tmp/claude-0/s/403302907423/scratchpad/lng/pre.py').read().split('def floor(')[0].replace(\"rnd=random.Random(11)\",\"rnd=random.Random(5)\"))\ndef KEYS(K):\n    def f(t,u):\n        a=K[0]; b=K[-1]\n        for p_,q_ in zip(K,K[1:]):\n            if p_[0]<=t<=q_[0]: a,b=p_,q_; break\n        else: a=b=(K[0] if t<K[0][0] else K[-1])\n        k=0 if a is b else sm(t,a[0],b[0]); return orb(a[1]*(1-k)+b[1]*k,a[2]*(1-k)+b[2]*k,a[3]*(1-k)+b[3]*k,tuple(x*(1-k)+y*k for x,y in zip(a[4],b[4])),a[5]*(1-k)+b[5]*k)\n    return f\nCAMS['full']=KEYS([(a,b,c_,d,tuple(g_),h) for a,b,c_,d,g_,h in EV['cam']])\n_b3=open('/tmp/claude-0/s/403302907423/scratchpad/wk3/base.py').read(); exec(_b3[_b3.index('def studio('):_b3.index('def disc(')].replace('def studio(','def studio3(')); studio3((.026,.088,.165),(.004,.014,.032),.52,(.95,1.1))\n_p3=open('/tmp/claude-0/s/403302907423/scratchpad/lng/pre.py').read(); exec(_p3[_p3.index('def floor('):])\nfor o_ in sc.objects:\n    if o_.name.split('.')[0]=='floor' or ('still' in EV and o_.name.split('.')[0] in('bars','rail')): o_.hide_render=True\nif 'still' not in EV: floor((.010,.026,.055),.30,z=-.001,fade=(3.0,7.5))\nW0_=lambda V:wfix(V,0); one=lambda i:(lambda q:(q[0],q[1],W0_(q[0])))(prt(i))\ndef onoff(t,L,d=.18):      # how strongly something is lit: L = [[from, to], ...]\n    return max([sm(t,a-.06,a+d)*(1-sm(t,b-.10,b+.15)) for a,b in L]+[0.])\nP(livm)['Emission Color'].default_value=(1,.28,.06,1)\n_pose0=pose; EXTRA=[]\ndef pose(t):\n    r=_pose0(t); b=float(wave(t*EV.get('bpm',72)/60)); on=EV.get('on',{})\n    if 'liver' in on: k=onoff(t,on['liver']); P(livm)['Emission Strength'].default_value=(.55+.25*math.sin(t*5))*k; P(livm)['Alpha'].default_value=.75+.25*k\n    if 'heart' in on: P(heartm)['Emission Strength'].default_value=.45+.9*b+2.0*onoff(t,on['heart'])*(.5+.5*b)\n    if 'brain' in on: P(brm)['Emission Strength'].default_value=.06+(.75+.25*math.sin(t*5))*onoff(t,on['brain'])\n    if 'art' in on: setph(art,t*EV.get('bpm',72)/60*.9,1+EV.get('artgain',1.7)*onoff(t,on['art']))\n    for f in EXTRA: r|=(f(t,r) or {})\n    return r\n"
+},
+"step": 2,
+"lens": 1.0,
+"sub": []
+},
+"tu1": {
+"v": "dry",
+"py": "x_tube.py",
+"base": "tu1",
+"dur": 9.70833,
+"ev": {
+"mode": "sig",
+"d": [
+3.546,
+4.546
+],
+"cam": [
+[
+0.0,
+-14,
+12,
+3.2,
+[
+0,
+0,
+2.0
+],
+50
+],
+[
+3.885,
+-8,
+8.2,
+2.6,
+[
+-1.0,
+0,
+2.1
+],
+50
+],
+[
+5.633,
+8,
+8.2,
+2.6,
+[
+1.0,
+0,
+2.1
+],
+50
+],
+[
+9.712,
+2,
+11.4,
+2.9,
+[
+0,
+0,
+2.0
+],
+50
+]
+]
+},
+"step": 2,
+"lens": 1.0,
+"sub": []
+},
+"pp3": {
+"v": "dry",
+"py": "x_crowd.py",
+"base": "pp3",
+"dur": 6.08333,
+"ev": {
+"block": [
+[
+"mix",
+12,
+6,
+0,
+0,
+0.86,
+1.1
+]
+],
+"go": [
+[
+1.9809999999999999,
+[
+0,
+1,
+2,
+6,
+7,
+8
+],
+-1.25
+],
+[
+1.9809999999999999,
+[
+3,
+4,
+5,
+9,
+10,
+11
+],
+1.25
+]
+],
+"on": [
+[
+2.7809999999999997,
+[
+0,
+1,
+2,
+6,
+7,
+8
+],
+"g"
+],
+[
+2.7809999999999997,
+[
+3,
+4,
+5,
+9,
+10,
+11
+],
+"r"
+]
+],
+"step": 0.04,
+"cam": [
+[
+0.0,
+-16,
+7.0,
+1.9,
+[
+0,
+0.4,
+1.0
+],
+50
+],
+[
+6.087,
+8,
+9.2,
+2.1,
+[
+0,
+0.4,
+1.0
+],
+50
+]
+]
+},
+"step": 2,
+"lens": 1.0,
+"sub": []
+},
+"cs1": {
+"v": "dry",
+"py": "w_body.py",
+"base": "cs1",
+"dur": 9.75,
+"ev": {
+"bpm": 72,
+"still": 0.12,
+"amp": 0,
+"site": [
+3.923,
+4.143,
+4.363,
+4.583,
+4.803,
+5.023
+],
+"cam": [
+[
+0.0,
+-24,
+1.9,
+1.45,
+[
+-0.2,
+-0.02,
+1.32
+],
+50
+],
+[
+2.926,
+-8,
+1.35,
+1.42,
+[
+-0.2,
+-0.02,
+1.34
+],
+50
+],
+[
+6.047,
+8,
+1.75,
+1.3,
+[
+-0.26,
+-0.02,
+1.22
+],
+50
+],
+[
+9.753,
+-6,
+1.55,
+1.36,
+[
+-0.22,
+-0.02,
+1.28
+],
+50
+]
+],
+"SHOTCODE": "\nexec(open('/tmp/claude-0/s/403302907423/scratchpad/lng/pre.py').read().split('def floor(')[0].replace(\"rnd=random.Random(11)\",\"rnd=random.Random(5)\"))\ndef KEYS(K):\n    def f(t,u):\n        a=K[0]; b=K[-1]\n        for p_,q_ in zip(K,K[1:]):\n            if p_[0]<=t<=q_[0]: a,b=p_,q_; break\n        else: a=b=(K[0] if t<K[0][0] else K[-1])\n        k=0 if a is b else sm(t,a[0],b[0]); return orb(a[1]*(1-k)+b[1]*k,a[2]*(1-k)+b[2]*k,a[3]*(1-k)+b[3]*k,tuple(x*(1-k)+y*k for x,y in zip(a[4],b[4])),a[5]*(1-k)+b[5]*k)\n    return f\nCAMS['full']=KEYS([(a,b,c_,d,tuple(g_),h) for a,b,c_,d,g_,h in EV['cam']])\n_b3=open('/tmp/claude-0/s/403302907423/scratchpad/wk3/base.py').read(); exec(_b3[_b3.index('def studio('):_b3.index('def disc(')].replace('def studio(','def studio3(')); studio3((.026,.088,.165),(.004,.014,.032),.52,(.95,1.1))\n_p3=open('/tmp/claude-0/s/403302907423/scratchpad/lng/pre.py').read(); exec(_p3[_p3.index('def floor('):])\nfor o_ in sc.objects:\n    if o_.name.split('.')[0]=='floor' or ('still' in EV and o_.name.split('.')[0] in('bars','rail')): o_.hide_render=True\nif 'still' not in EV: floor((.010,.026,.055),.30,z=-.001,fade=(3.0,7.5))\nW0_=lambda V:wfix(V,0); one=lambda i:(lambda q:(q[0],q[1],W0_(q[0])))(prt(i))\ndef onoff(t,L,d=.18):      # how strongly something is lit: L = [[from, to], ...]\n    return max([sm(t,a-.06,a+d)*(1-sm(t,b-.10,b+.15)) for a,b in L]+[0.])\nP(livm)['Emission Color'].default_value=(1,.28,.06,1)\n_pose0=pose; EXTRA=[]\ndef pose(t):\n    r=_pose0(t); b=float(wave(t*EV.get('bpm',72)/60)); on=EV.get('on',{})\n    if 'liver' in on: k=onoff(t,on['liver']); P(livm)['Emission Strength'].default_value=(.55+.25*math.sin(t*5))*k; P(livm)['Alpha'].default_value=.75+.25*k\n    if 'heart' in on: P(heartm)['Emission Strength'].default_value=.45+.9*b+2.0*onoff(t,on['heart'])*(.5+.5*b)\n    if 'brain' in on: P(brm)['Emission Strength'].default_value=.06+(.75+.25*math.sin(t*5))*onoff(t,on['brain'])\n    if 'art' in on: setph(art,t*EV.get('bpm',72)/60*.9,1+EV.get('artgain',1.7)*onoff(t,on['art']))\n    for f in EXTRA: r|=(f(t,r) or {})\n    return r\n\ncam_=[mat('cs%d'%i,(.78,.012,.045),.3,.6,emit=.0,ec=(1,.03,.08),alpha=.95) for i in range(6)]; _bv,_bf=ball(18,12,1); _bv=A3(_bv); el=lambda c,s:(_bv*A3(s)+A3(c),A3(_bf),wfix(_bv,0))\nmk([el((0,-14.2,147.3),(1.9,2.4,.85))],cam_[0],'mouth'); mk([el((0,-10.9,146.2),(1.1,.75,2.2))],cam_[1],'throat'); mk([one('FMA55099')],cam_[2],'larynx'); mk([one('FMA7131')],cam_[3],'esoph'); mk([one('FMA7197')],cam_[4],'liver2'); mk([one('FMA14543nsn'),one('FMA14544')],cam_[5],'bowel')\nonly(liver=False,gut=False,muscles=False,hem=False); P(shm)['Alpha'].default_value=.16; P(thor)['Alpha'].default_value=.10; P(lungm)['Alpha'].default_value=.07; P(heartm)['Alpha'].default_value=.55\n_pl=place; OFC=[None]\ndef place(ph,amp=1.,beat=0.,breath=0.):\n    r=_pl(ph,amp,beat,breath)\n    if OFC[0] is None: G=rig(ph,amp); OFC[0]=A3([1.5*amp*math.cos(2*math.pi*(ph-.28)),OY,-lbs(SOLE[0],SOLE[1],G)[:,2].min()])\n    o_=OFC[0]; r|=dict(mouth=(A3([0,-17,147.3])+o_)*K,throat=(A3([-.6,-11.5,146])+o_)*K,voice=(A3([0,-14.5,142])+o_)*K,eso=(A3([0,-9,128])+o_)*K,liver=(A3([-5.5,-13,117])+o_)*K,bowel=(A3([7,-13,97])+o_)*K,breast=(A3([8,-17,126])+o_)*K); return r\ndef _cn(t,r):\n    for i,m in enumerate(cam_): a=EV['site'][i]; k=sm(t,a-.05,a+.15); P(m)['Emission Strength'].default_value=(.20+.09*math.sin(t*5+i))*k*(1+3.0*max(0,1-abs(t-a-.12)/.25)); P(m)['Alpha'].default_value=(.10+.80*k) if i not in(4,5) else (.10+.62*k)\n    return {}\nEXTRA.append(_cn)\n"
+},
+"step": 2,
+"lens": 1.0,
+"sub": []
+},
+"cd4": {
+"v": "dry",
+"py": "x_days.py",
+"base": "cd4",
+"dur": 10.125,
+"ev": {
+"dim0": "g",
+"extra": 1.3,
+"on": [
+[
+1.35,
+[
+31
+],
+"y"
+]
+],
+"cam": [
+[
+0.0,
+-16,
+10.6,
+1.2,
+[
+0,
+0,
+0.1
+],
+50
+],
+[
+2.431,
+4,
+5.6,
+-2.2,
+[
+-0.9,
+0,
+-2.75
+],
+50
+],
+[
+6.077,
+10,
+6.6,
+-1.8,
+[
+-1.2,
+0,
+-2.35
+],
+50
+],
+[
+10.128,
+-8,
+8.6,
+-1.0,
+[
+-1.3,
+0,
+-1.55
+],
+50
+]
+]
+},
+"step": 2,
+"lens": 1.0,
+"sub": []
+},
+"rs1": {
+"v": "dry",
+"py": "x_drink.py",
+"base": "rs1",
+"dur": 3.04167,
+"ev": {
+"mode": "reset",
+"hit": 1.9889999999999999
+},
+"step": 1,
+"lens": 1.0,
+"sub": []
+},
+"wh1": {
+"v": "dry",
+"py": "x_wheel.py",
+"base": "wh1",
+"dur": 4.91667,
+"ev": {
+"roll": [
+[
+0,
+73
+],
+[
+1.966,
+0,
+1
+],
+[
+9,
+0
+]
+],
+"glow": 1.986,
+"cam": [
+[
+0.0,
+-24,
+7.2,
+1.5,
+[
+0,
+0,
+-0.12
+],
+50
+],
+[
+2.214,
+-6,
+5.7,
+0.9,
+[
+0,
+0,
+-0.12
+],
+50
+],
+[
+4.92,
+12,
+6.3,
+1.0,
+[
+0,
+0,
+-0.12
+],
+50
+]
+]
+},
+"step": 1,
+"lens": 1.0,
+"sub": []
+},
+"ch1": {
+"v": "dry",
+"py": "x_crowd.py",
+"base": "ch1",
+"dur": 4.70833,
+"ev": {
+"block": [
+[
+"mix",
+11,
+6,
+0,
+0,
+0.8,
+1.0
+]
+],
+"mode": "cheer",
+"confetti": 2.756,
+"cam": [
+[
+0.0,
+-14,
+6.0,
+1.2,
+[
+0,
+0.3,
+1.25
+],
+46
+],
+[
+4.712,
+10,
+5.0,
+1.3,
+[
+0,
+0.3,
+1.25
+],
+46
+]
+]
+},
+"step": 1,
+"lens": 1.0,
+"sub": []
+},
+"nx1": {
+"v": "dry",
+"py": "y_art.py",
+"base": "nx1",
+"dur": 5.70833,
+"ev": {
+"mode": "age",
+"ages": [
+[
+0,
+20
+],
+[
+0.5,
+20
+],
+[
+4.111666666666666,
+60
+],
+[
+5.711666666666667,
+60
+]
+],
+"cam": [
+[
+0.0,
+-18,
+16,
+2.6,
+[
+0.25,
+0.2,
+0
+],
+50
+],
+[
+5.712,
+-6,
+11.5,
+-1.0,
+[
+0.25,
+0.2,
+0
+],
+50
+]
+]
+},
+"step": 2,
+"lens": 1.0,
+"sub": [],
+"roll": 90
+},
+"fa1": {
+"v": "age",
+"py": "y_face.py",
+"base": "fa1",
+"dur": 3.16667,
+"ev": {
+"age": [
+[
+0,
+20
+],
+[
+0.35,
+20
+],
+[
+2.5,
+60
+],
+[
+4,
+60
+]
+],
+"cam": [
+[
+0,
+-24,
+0.86,
+0.05,
+65
+],
+[
+3.2,
+14,
+0.64,
+0.02,
+65
+]
+]
+},
+"step": 1,
+"lens": 1.0,
+"sub": []
+},
+"nk1": {
+"v": "age",
+"py": "w_body.py",
+"base": "nk1",
+"dur": 4.79167,
+"ev": {
+"bpm": 72,
+"still": 0.12,
+"amp": 0,
+"on": {
+"art": [
+[
+0.3,
+9
+]
+]
+},
+"artgain": 1.4,
+"cam": [
+[
+0.0,
+-34,
+1.7,
+1.52,
+[
+0,
+-0.02,
+1.42
+],
+50
+],
+[
+2.158,
+-14,
+0.78,
+1.56,
+[
+0.0,
+-0.03,
+1.5
+],
+50
+],
+[
+4.795,
+16,
+0.5,
+1.34,
+[
+0.01,
+-0.05,
+1.3
+],
+50
+]
+],
+"SHOTCODE": "\nexec(open('/tmp/claude-0/s/403302907423/scratchpad/lng/pre.py').read().split('def floor(')[0].replace(\"rnd=random.Random(11)\",\"rnd=random.Random(5)\"))\ndef KEYS(K):\n    def f(t,u):\n        a=K[0]; b=K[-1]\n        for p_,q_ in zip(K,K[1:]):\n            if p_[0]<=t<=q_[0]: a,b=p_,q_; break\n        else: a=b=(K[0] if t<K[0][0] else K[-1])\n        k=0 if a is b else sm(t,a[0],b[0]); return orb(a[1]*(1-k)+b[1]*k,a[2]*(1-k)+b[2]*k,a[3]*(1-k)+b[3]*k,tuple(x*(1-k)+y*k for x,y in zip(a[4],b[4])),a[5]*(1-k)+b[5]*k)\n    return f\nCAMS['full']=KEYS([(a,b,c_,d,tuple(g_),h) for a,b,c_,d,g_,h in EV['cam']])\n_b3=open('/tmp/claude-0/s/403302907423/scratchpad/wk3/base.py').read(); exec(_b3[_b3.index('def studio('):_b3.index('def disc(')].replace('def studio(','def studio3(')); studio3((.026,.088,.165),(.004,.014,.032),.52,(.95,1.1))\n_p3=open('/tmp/claude-0/s/403302907423/scratchpad/lng/pre.py').read(); exec(_p3[_p3.index('def floor('):])\nfor o_ in sc.objects:\n    if o_.name.split('.')[0]=='floor' or ('still' in EV and o_.name.split('.')[0] in('bars','rail')): o_.hide_render=True\nif 'still' not in EV: floor((.010,.026,.055),.30,z=-.001,fade=(3.0,7.5))\nW0_=lambda V:wfix(V,0); one=lambda i:(lambda q:(q[0],q[1],W0_(q[0])))(prt(i))\ndef onoff(t,L,d=.18):      # how strongly something is lit: L = [[from, to], ...]\n    return max([sm(t,a-.06,a+d)*(1-sm(t,b-.10,b+.15)) for a,b in L]+[0.])\nP(livm)['Emission Color'].default_value=(1,.28,.06,1)\n_pose0=pose; EXTRA=[]\ndef pose(t):\n    r=_pose0(t); b=float(wave(t*EV.get('bpm',72)/60)); on=EV.get('on',{})\n    if 'liver' in on: k=onoff(t,on['liver']); P(livm)['Emission Strength'].default_value=(.55+.25*math.sin(t*5))*k; P(livm)['Alpha'].default_value=.75+.25*k\n    if 'heart' in on: P(heartm)['Emission Strength'].default_value=.45+.9*b+2.0*onoff(t,on['heart'])*(.5+.5*b)\n    if 'brain' in on: P(brm)['Emission Strength'].default_value=.06+(.75+.25*math.sin(t*5))*onoff(t,on['brain'])\n    if 'art' in on: setph(art,t*EV.get('bpm',72)/60*.9,1+EV.get('artgain',1.7)*onoff(t,on['art']))\n    for f in EXTRA: r|=(f(t,r) or {})\n    return r\n\nonly(muscles=False)\n"
+},
+"step": 2,
+"lens": 1.0,
+"sub": []
+},
+"ag1": {
+"v": "age",
+"py": "y_art.py",
+"base": "ag1",
+"dur": 4.33333,
+"ev": {
+"mode": "age",
+"ages": [
+[
+0,
+20
+],
+[
+1.7850000000000001,
+20
+],
+[
+2.125,
+30
+],
+[
+2.2849999999999997,
+30
+],
+[
+2.625,
+40
+],
+[
+2.7649999999999997,
+40
+],
+[
+3.105,
+50
+],
+[
+3.3649999999999998,
+50
+],
+[
+3.7849999999999997,
+60
+]
+],
+"cam": [
+[
+0.0,
+-18,
+16.5,
+2.6,
+[
+0.25,
+0.2,
+0
+],
+50
+],
+[
+4.337,
+-6,
+11.8,
+-1.0,
+[
+0.25,
+0.2,
+0
+],
+50
+]
+]
+},
+"step": 2,
+"lens": 1.0,
+"sub": [],
+"roll": 90
+},
+"sp1": {
+"v": "age",
+"py": "y_steps.py",
+"base": "sp1",
+"dur": 4.08333,
+"ev": {
+"on": [
+[
+0.284,
+0,
+"y"
+],
+[
+0.584,
+1,
+"y"
+],
+[
+0.884,
+2,
+"y"
+],
+[
+1.184,
+3,
+"y"
+],
+[
+1.484,
+4,
+"y"
+]
+],
+"cam": [
+[
+0.0,
+-96,
+5.6,
+1.9,
+[
+0,
+-0.5,
+1.45
+],
+50
+],
+[
+4.087,
+-84,
+9.6,
+2.7,
+[
+0,
+-2.8,
+1.7
+],
+50
+]
+]
+},
+"step": 2,
+"lens": 1.0,
+"sub": []
+},
+"gm1": {
+"v": "age",
+"py": "w_body.py",
+"base": "gm1",
+"dur": 4.04167,
+"ev": {
+"bpm": 96,
+"plq": [
+[
+1.528,
+9
+]
+],
+"pqs": 1.9,
+"cam": [
+[
+0.0,
+-42,
+2.9,
+1.15,
+[
+0,
+-0.05,
+1.0
+],
+50
+],
+[
+4.045,
+-20,
+2.1,
+1.25,
+[
+0,
+-0.05,
+1.1
+],
+50
+]
+],
+"SHOTCODE": "\nexec(open('/tmp/claude-0/s/403302907423/scratchpad/lng/pre.py').read().split('def floor(')[0].replace(\"rnd=random.Random(11)\",\"rnd=random.Random(5)\"))\ndef KEYS(K):\n    def f(t,u):\n        a=K[0]; b=K[-1]\n        for p_,q_ in zip(K,K[1:]):\n            if p_[0]<=t<=q_[0]: a,b=p_,q_; break\n        else: a=b=(K[0] if t<K[0][0] else K[-1])\n        k=0 if a is b else sm(t,a[0],b[0]); return orb(a[1]*(1-k)+b[1]*k,a[2]*(1-k)+b[2]*k,a[3]*(1-k)+b[3]*k,tuple(x*(1-k)+y*k for x,y in zip(a[4],b[4])),a[5]*(1-k)+b[5]*k)\n    return f\nCAMS['full']=KEYS([(a,b,c_,d,tuple(g_),h) for a,b,c_,d,g_,h in EV['cam']])\n_b3=open('/tmp/claude-0/s/403302907423/scratchpad/wk3/base.py').read(); exec(_b3[_b3.index('def studio('):_b3.index('def disc(')].replace('def studio(','def studio3(')); studio3((.026,.088,.165),(.004,.014,.032),.52,(.95,1.1))\n_p3=open('/tmp/claude-0/s/403302907423/scratchpad/lng/pre.py').read(); exec(_p3[_p3.index('def floor('):])\nfor o_ in sc.objects:\n    if o_.name.split('.')[0]=='floor' or ('still' in EV and o_.name.split('.')[0] in('bars','rail')): o_.hide_render=True\nif 'still' not in EV: floor((.010,.026,.055),.30,z=-.001,fade=(3.0,7.5))\nW0_=lambda V:wfix(V,0); one=lambda i:(lambda q:(q[0],q[1],W0_(q[0])))(prt(i))\ndef onoff(t,L,d=.18):      # how strongly something is lit: L = [[from, to], ...]\n    return max([sm(t,a-.06,a+d)*(1-sm(t,b-.10,b+.15)) for a,b in L]+[0.])\nP(livm)['Emission Color'].default_value=(1,.28,.06,1)\n_pose0=pose; EXTRA=[]\ndef pose(t):\n    r=_pose0(t); b=float(wave(t*EV.get('bpm',72)/60)); on=EV.get('on',{})\n    if 'liver' in on: k=onoff(t,on['liver']); P(livm)['Emission Strength'].default_value=(.55+.25*math.sin(t*5))*k; P(livm)['Alpha'].default_value=.75+.25*k\n    if 'heart' in on: P(heartm)['Emission Strength'].default_value=.45+.9*b+2.0*onoff(t,on['heart'])*(.5+.5*b)\n    if 'brain' in on: P(brm)['Emission Strength'].default_value=.06+(.75+.25*math.sin(t*5))*onoff(t,on['brain'])\n    if 'art' in on: setph(art,t*EV.get('bpm',72)/60*.9,1+EV.get('artgain',1.7)*onoff(t,on['art']))\n    for f in EXTRA: r|=(f(t,r) or {})\n    return r\n\npqm=mat('plq',(1,.72,.12),.35,.6,emit=1.1,ec=(1,.62,.04)); _bv,_bf=ball(16,12,1); _bv=A3(_bv); PQ=[]\nSP=[(2.4,-10.6,141.6,.62,0),(-2.4,-10.6,141.6,.62,0),(3.0,-13.6,126.0,.58,0),(1.2,-14.2,122.5,.50,0),(-3.4,-13.2,122.5,.52,0),(.5,-8.6,101.5,.95,0),(-.3,-8.4,106,.70,0),(5.2,-15.2,81.8,.66,1),(-5.2,-15.2,81.8,.66,4),(6.95,-13.2,69,.62,1),(-6.95,-13.2,69,.62,4),(7.1,-7.8,55.5,.60,1),(-7.1,-7.8,55.5,.60,4)]\nPZ=EV.get('pqs',1.); mk([(_bv*A3([s*PZ,s*PZ,s*1.5*PZ**.6])*(1+.16*np.sin(_bv[:,:1]*5+i))+A3([x,y,z]),A3(_bf),wfix(_bv,b)) for i,(x,y,z,s,b) in enumerate(SP)],pqm,'plaque')\ndef _pq(t,r): k=onoff(t,EV['plq']); P(pqm)['Emission Strength'].default_value=(1.3+.7*math.sin(t*5.2))*k; P(pqm)['Alpha'].default_value=k; return {}\nEXTRA.append(_pq)\n_plq=place; OFQ=[None]\ndef place(ph,amp=1.,beat=0.,breath=0.):\n    r=_plq(ph,amp,beat,breath); G=rig(ph,amp); z=lbs(SOLE[0],SOLE[1],G)[:,2].min(); o_=A3([1.5*amp*math.cos(2*math.pi*(ph-.28)),OY,-z])\n    for i,(x,y,z_,s,b) in enumerate(SP): r[f'q{i}']=(lbs(A3([[x,y,z_]]),[(b,1.)],G)[0]+o_)*K\n    return r\n\nonly(muscles=False,hem=False,gut=False); P(shm)['Alpha'].default_value=.16\n"
+},
+"step": 1,
+"lens": 1.0,
+"sub": []
+},
+"rn1": {
+"v": "age",
+"py": "x_heart.py",
+"base": "rn1",
+"dur": 4.45833,
+"ev": {
+"mode": "beat",
+"r0": 80,
+"r1": 194,
+"up": 0.895,
+"look": "red",
+"cam": [
+[
+0.0,
+-30,
+15,
+1.0,
+[
+0.6,
+0,
+0.2
+],
+50
+],
+[
+4.462,
+14,
+11.4,
+0.4,
+[
+1.15,
+0,
+0.2
+],
+50
+]
+]
+},
+"step": 1,
+"lens": 1.0,
+"sub": []
+},
+"rb1": {
+"v": "age",
+"py": "y_ring.py",
+"base": "rb1",
+"dur": 4.41667,
+"ev": {
+"stiff": 0,
+"bpm": 84,
+"cam": [
+[
+0.0,
+-24,
+13.4,
+2.4,
+[
+2.9,
+0,
+0
+],
+50
+],
+[
+4.42,
+12,
+11.0,
+1.0,
+[
+2.9,
+0,
+0
+],
+50
+]
+]
+},
+"step": 1,
+"lens": 1.0,
+"sub": []
+},
+"iv1": {
+"v": "age",
+"py": "y_art.py",
+"base": "iv1",
+"dur": 6.66667,
+"ev": {
+"mode": "probe",
+"ages": [
+[
+0,
+27
+]
+],
+"zt": [
+0,
+3.684,
+4.884,
+6.67
+],
+"zv": [
+-9.5,
+-8.5,
+-3.5,
+0.5
+],
+"cam": [
+[
+0.0,
+-16,
+16,
+2.0,
+[
+0.25,
+0.2,
+0
+],
+50
+],
+[
+2.668,
+-22,
+13.5,
+7.0,
+[
+0.1,
+0.3,
+-1.8
+],
+50
+],
+[
+6.67,
+-12,
+8.2,
+4.6,
+[
+0.2,
+0.3,
+0
+],
+50
+]
+]
+},
+"step": 2,
+"lens": 1.0,
+"sub": [],
+"roll": 90
+},
+"pp4": {
+"v": "age",
+"py": "x_crowd.py",
+"base": "pp4",
+"dur": 4.54167,
+"ev": {
+"block": [
+[
+"y",
+6,
+6,
+0,
+0,
+0.78,
+1
+]
+],
+"on": [
+[
+2.284,
+[
+3
+],
+"r"
+]
+],
+"dim": 2.284,
+"cam": [
+[
+0.0,
+-18,
+6.2,
+1.5,
+[
+0,
+0,
+1.0
+],
+50
+],
+[
+4.545,
+8,
+5.0,
+1.4,
+[
+0,
+0,
+1.0
+],
+50
+]
+]
+},
+"step": 2,
+"lens": 1.0,
+"sub": []
+},
+"tb1": {
+"v": "age",
+"py": "x_tube.py",
+"base": "tb1",
+"dur": 9.95833,
+"ev": {
+"mode": "chol",
+"spin": 2.1809999999999996,
+"row": 7.111,
+"cam": [
+[
+0,
+-14,
+9.8,
+3.0,
+[
+0,
+0,
+2.0
+],
+50
+],
+[
+3.5809999999999995,
+6,
+6.8,
+2.7,
+[
+0,
+0,
+2.05
+],
+50
+],
+[
+6.861,
+16,
+7.6,
+2.7,
+[
+0,
+0,
+2.0
+],
+50
+],
+[
+8.061,
+-4,
+13.0,
+3.4,
+[
+0,
+0,
+1.9
+],
+50
+],
+[
+9.961666666666666,
+8,
+11.4,
+3.2,
+[
+0,
+0,
+1.9
+],
+50
+]
+]
+},
+"step": 2,
+"lens": 1.0,
+"sub": []
+},
+"ag2": {
+"v": "age",
+"py": "y_art.py",
+"base": "ag2",
+"dur": 3.91667,
+"ev": {
+"mode": "age",
+"ages": [
+[
+0,
+20
+],
+[
+0.15,
+20
+],
+[
+1.15,
+30
+],
+[
+9,
+30
+]
+],
+"cam": [
+[
+0.0,
+-14,
+13.5,
+2.0,
+[
+0.25,
+0.2,
+0
+],
+50
+],
+[
+3.92,
+-4,
+10.6,
+-0.8,
+[
+0.4,
+0.2,
+0
+],
+50
+]
+]
+},
+"step": 2,
+"lens": 1.0,
+"sub": [],
+"roll": 90
+},
+"wl1": {
+"v": "age",
+"py": "y_wall.py",
+"base": "wl1",
+"dur": 5.0,
+"ev": {
+"fill0": 0.15,
+"fill1": 1.0,
+"k0": 0.6,
+"k1": 4.703333333333333,
+"slip": 0.05,
+"spread": 2.6,
+"hot": 3.635,
+"cam": [
+[
+0.0,
+-20,
+9.8,
+2.4,
+[
+0.4,
+0.4,
+0.45
+],
+50
+],
+[
+5.003,
+10,
+7.6,
+1.2,
+[
+0,
+0.2,
+-0.1
+],
+50
+]
+]
+},
+"step": 2,
+"lens": 1.0,
+"sub": []
+},
+"pp5": {
+"v": "age",
+"py": "x_crowd.py",
+"base": "pp5",
+"dur": 11.125,
+"ev": {
+"block": [
+[
+"ym",
+5,
+5,
+0,
+0,
+0.8,
+1
+],
+[
+"yf",
+12,
+12,
+10.4,
+0,
+0.72,
+1
+]
+],
+"on": [
+[
+3.84,
+[
+2
+],
+"r"
+],
+[
+9.64,
+[
+11
+],
+"r"
+]
+],
+"cam": [
+[
+0,
+-22,
+8.4,
+1.7,
+[
+0,
+0,
+1.0
+],
+50
+],
+[
+3.44,
+-8,
+5.4,
+1.45,
+[
+0,
+0,
+1.0
+],
+50
+],
+[
+8.030000000000001,
+6,
+5.0,
+1.4,
+[
+0.1,
+0,
+1.02
+],
+50
+],
+[
+9.13,
+-8,
+9.4,
+1.7,
+[
+10.4,
+0,
+1.0
+],
+50
+],
+[
+11.128333333333334,
+8,
+8.6,
+1.6,
+[
+10.4,
+0,
+1.0
+],
+50
+]
+]
+},
+"step": 2,
+"lens": 1.0,
+"sub": []
+},
+"fo1": {
+"v": "age",
+"py": "y_phone.py",
+"base": "fo1",
+"dur": 9.16667,
+"ev": {
+"turn": [
+[
+0,
+40
+],
+[
+1.0,
+-14
+],
+[
+4.5,
+-4
+],
+[
+9.3,
+14
+]
+],
+"x": -1.5,
+"cam": [
+[
+0.0,
+0,
+10,
+0.5,
+[
+0,
+0,
+0
+],
+50
+],
+[
+3.851,
+-5,
+8.0,
+0.2,
+[
+-0.5,
+0,
+0
+],
+50
+],
+[
+9.17,
+-9,
+6.9,
+0.4,
+[
+-0.55,
+0,
+0.1
+],
+50
+]
+]
+},
+"step": 2,
+"lens": 1.0,
+"sub": []
+},
+"ag3": {
+"v": "age",
+"py": "y_art.py",
+"base": "ag3",
+"dur": 3.83333,
+"ev": {
+"mode": "age",
+"ages": [
+[
+0,
+30
+],
+[
+0.15,
+30
+],
+[
+1.15,
+40
+],
+[
+9,
+40
+]
+],
+"cam": [
+[
+0.0,
+-14,
+13.5,
+2.0,
+[
+0.25,
+0.2,
+0
+],
+50
+],
+[
+3.837,
+-4,
+10.2,
+-0.8,
+[
+0.4,
+0.2,
+0
+],
+50
+]
+]
+},
+"step": 2,
+"lens": 1.0,
+"sub": [],
+"roll": 90
+},
+"pp6": {
+"v": "age",
+"py": "x_crowd.py",
+"base": "pp6",
+"dur": 10.25,
+"ev": {
+"live": 0,
+"block": [
+[
+"s",
+60,
+12,
+0,
+0,
+0.8,
+0.95
+]
+],
+"on": [
+[
+8.068,
+[
+0,
+2,
+7,
+8,
+10,
+12,
+13,
+20,
+21,
+22,
+24,
+26,
+27,
+28,
+29,
+31,
+32,
+36,
+37,
+38,
+39,
+40,
+41,
+42,
+43,
+44,
+45,
+47,
+48,
+49,
+50,
+51,
+52,
+53,
+54,
+56,
+58,
+59
+],
+"r"
+]
+],
+"step": 0.018,
+"appear": 0.1,
+"dim": 8.767999999999999,
+"cam": [
+[
+0.0,
+-20,
+9.5,
+2.2,
+[
+0,
+0.6,
+1.0
+],
+50
+],
+[
+4.614,
+-6,
+12.5,
+3.2,
+[
+0,
+1.4,
+0.9
+],
+50
+],
+[
+7.177,
+2,
+11.4,
+3.0,
+[
+0,
+1.4,
+0.95
+],
+50
+],
+[
+10.253,
+12,
+13.6,
+3.8,
+[
+0,
+1.6,
+0.8
+],
+50
+]
+]
+},
+"step": 2,
+"lens": 1.0,
+"sub": []
+},
+"lg1": {
+"v": "age",
+"py": "w_body.py",
+"base": "lg1",
+"dur": 5.58333,
+"ev": {
+"bpm": 72,
+"still": 0.12,
+"amp": 0,
+"plq": [
+[
+3.4909999999999997,
+9
+]
+],
+"pqs": 1.5,
+"on": {
+"art": [
+[
+0.2,
+9
+]
+]
+},
+"cam": [
+[
+0.0,
+-26,
+2.1,
+1.05,
+[
+0,
+-0.05,
+0.92
+],
+50
+],
+[
+5.587,
+12,
+1.05,
+0.8,
+[
+0,
+-0.05,
+0.72
+],
+50
+]
+],
+"SHOTCODE": "\nexec(open('/tmp/claude-0/s/403302907423/scratchpad/lng/pre.py').read().split('def floor(')[0].replace(\"rnd=random.Random(11)\",\"rnd=random.Random(5)\"))\ndef KEYS(K):\n    def f(t,u):\n        a=K[0]; b=K[-1]\n        for p_,q_ in zip(K,K[1:]):\n            if p_[0]<=t<=q_[0]: a,b=p_,q_; break\n        else: a=b=(K[0] if t<K[0][0] else K[-1])\n        k=0 if a is b else sm(t,a[0],b[0]); return orb(a[1]*(1-k)+b[1]*k,a[2]*(1-k)+b[2]*k,a[3]*(1-k)+b[3]*k,tuple(x*(1-k)+y*k for x,y in zip(a[4],b[4])),a[5]*(1-k)+b[5]*k)\n    return f\nCAMS['full']=KEYS([(a,b,c_,d,tuple(g_),h) for a,b,c_,d,g_,h in EV['cam']])\n_b3=open('/tmp/claude-0/s/403302907423/scratchpad/wk3/base.py').read(); exec(_b3[_b3.index('def studio('):_b3.index('def disc(')].replace('def studio(','def studio3(')); studio3((.026,.088,.165),(.004,.014,.032),.52,(.95,1.1))\n_p3=open('/tmp/claude-0/s/403302907423/scratchpad/lng/pre.py').read(); exec(_p3[_p3.index('def floor('):])\nfor o_ in sc.objects:\n    if o_.name.split('.')[0]=='floor' or ('still' in EV and o_.name.split('.')[0] in('bars','rail')): o_.hide_render=True\nif 'still' not in EV: floor((.010,.026,.055),.30,z=-.001,fade=(3.0,7.5))\nW0_=lambda V:wfix(V,0); one=lambda i:(lambda q:(q[0],q[1],W0_(q[0])))(prt(i))\ndef onoff(t,L,d=.18):      # how strongly something is lit: L = [[from, to], ...]\n    return max([sm(t,a-.06,a+d)*(1-sm(t,b-.10,b+.15)) for a,b in L]+[0.])\nP(livm)['Emission Color'].default_value=(1,.28,.06,1)\n_pose0=pose; EXTRA=[]\ndef pose(t):\n    r=_pose0(t); b=float(wave(t*EV.get('bpm',72)/60)); on=EV.get('on',{})\n    if 'liver' in on: k=onoff(t,on['liver']); P(livm)['Emission Strength'].default_value=(.55+.25*math.sin(t*5))*k; P(livm)['Alpha'].default_value=.75+.25*k\n    if 'heart' in on: P(heartm)['Emission Strength'].default_value=.45+.9*b+2.0*onoff(t,on['heart'])*(.5+.5*b)\n    if 'brain' in on: P(brm)['Emission Strength'].default_value=.06+(.75+.25*math.sin(t*5))*onoff(t,on['brain'])\n    if 'art' in on: setph(art,t*EV.get('bpm',72)/60*.9,1+EV.get('artgain',1.7)*onoff(t,on['art']))\n    for f in EXTRA: r|=(f(t,r) or {})\n    return r\n\npqm=mat('plq',(1,.72,.12),.35,.6,emit=1.1,ec=(1,.62,.04)); _bv,_bf=ball(16,12,1); _bv=A3(_bv); PQ=[]\nSP=[(2.4,-10.6,141.6,.62,0),(-2.4,-10.6,141.6,.62,0),(3.0,-13.6,126.0,.58,0),(1.2,-14.2,122.5,.50,0),(-3.4,-13.2,122.5,.52,0),(.5,-8.6,101.5,.95,0),(-.3,-8.4,106,.70,0),(5.2,-15.2,81.8,.66,1),(-5.2,-15.2,81.8,.66,4),(6.95,-13.2,69,.62,1),(-6.95,-13.2,69,.62,4),(7.1,-7.8,55.5,.60,1),(-7.1,-7.8,55.5,.60,4)]\nPZ=EV.get('pqs',1.); mk([(_bv*A3([s*PZ,s*PZ,s*1.5*PZ**.6])*(1+.16*np.sin(_bv[:,:1]*5+i))+A3([x,y,z]),A3(_bf),wfix(_bv,b)) for i,(x,y,z,s,b) in enumerate(SP)],pqm,'plaque')\ndef _pq(t,r): k=onoff(t,EV['plq']); P(pqm)['Emission Strength'].default_value=(1.3+.7*math.sin(t*5.2))*k; P(pqm)['Alpha'].default_value=k; return {}\nEXTRA.append(_pq)\n_plq=place; OFQ=[None]\ndef place(ph,amp=1.,beat=0.,breath=0.):\n    r=_plq(ph,amp,beat,breath); G=rig(ph,amp); z=lbs(SOLE[0],SOLE[1],G)[:,2].min(); o_=A3([1.5*amp*math.cos(2*math.pi*(ph-.28)),OY,-z])\n    for i,(x,y,z_,s,b) in enumerate(SP): r[f'q{i}']=(lbs(A3([[x,y,z_]]),[(b,1.)],G)[0]+o_)*K\n    return r\n\nonly(gut=False,muscles=False,hem=False); P(shm)['Alpha'].default_value=.12\n"
+},
+"step": 2,
+"lens": 1.0,
+"sub": []
+},
+"ct1": {
+"v": "age",
+"py": "y_ct.py",
+"base": "ct1",
+"dur": 8.54167,
+"ev": {
+"go": 0.5,
+"scan": 5.855,
+"cam": [
+[
+0.0,
+-54,
+4.0,
+1.75,
+[
+0,
+-0.1,
+0.85
+],
+50
+],
+[
+4.272,
+-38,
+2.9,
+1.55,
+[
+0,
+0,
+0.95
+],
+50
+],
+[
+8.545,
+-20,
+2.35,
+1.45,
+[
+0,
+0.05,
+0.98
+],
+50
+]
+]
+},
+"step": 2,
+"lens": 1.0,
+"sub": []
+},
+"ca1": {
+"v": "age",
+"py": "x_heart.py",
+"base": "ca1",
+"dur": 3.29167,
+"ev": {
+"mode": "calc",
+"r0": 66,
+"look": "ct",
+"spots": 0.68,
+"cam": [
+[
+0.0,
+-20,
+13.5,
+1.0,
+[
+0,
+0,
+0.3
+],
+50
+],
+[
+3.295,
+18,
+10.2,
+0.8,
+[
+0.1,
+0,
+0.9
+],
+50
+]
+]
+},
+"step": 2,
+"lens": 1.0,
+"sub": []
+},
+"sp2": {
+"v": "age",
+"py": "y_steps.py",
+"base": "sp2",
+"dur": 10.20833,
+"ev": {
+"on": [
+[
+-3,
+0,
+"y"
+],
+[
+-3,
+1,
+"y"
+],
+[
+-3,
+2,
+"y"
+],
+[
+4.734,
+3,
+"b"
+],
+[
+5.1339999999999995,
+4,
+"b"
+]
+],
+"cam": [
+[
+0,
+-100,
+5.0,
+1.9,
+[
+0,
+-0.6,
+1.5
+],
+50
+],
+[
+3.654,
+-88,
+5.6,
+2.1,
+[
+0,
+-1.9,
+1.75
+],
+50
+],
+[
+5.334,
+-82,
+5.4,
+2.5,
+[
+0,
+-4.6,
+2.25
+],
+50
+],
+[
+6.954,
+-90,
+7.4,
+2.6,
+[
+0,
+-3.6,
+1.95
+],
+50
+],
+[
+10.211666666666666,
+-96,
+9.4,
+2.7,
+[
+0,
+-2.8,
+1.7
+],
+50
+]
+]
+},
+"step": 2,
+"lens": 1.0,
+"sub": []
+},
+"ag4": {
+"v": "age",
+"py": "y_art.py",
+"base": "ag4",
+"dur": 2.66667,
+"ev": {
+"mode": "age",
+"ages": [
+[
+0,
+40
+],
+[
+0.15,
+40
+],
+[
+1.15,
+50
+],
+[
+9,
+50
+]
+],
+"cam": [
+[
+0.0,
+-12,
+12.5,
+1.6,
+[
+0.25,
+0.2,
+0
+],
+50
+],
+[
+2.67,
+-4,
+10.0,
+-0.6,
+[
+0.4,
+0.2,
+0
+],
+50
+]
+]
+},
+"step": 2,
+"lens": 1.0,
+"sub": [],
+"roll": 90
+},
+"pp7": {
+"v": "age",
+"py": "x_crowd.py",
+"base": "pp7",
+"dur": 9.29167,
+"ev": {
+"block": [
+[
+"m",
+10,
+10,
+0,
+0,
+0.72,
+1
+]
+],
+"on": [
+[
+6.048,
+[
+1,
+4,
+6,
+9
+],
+"r"
+]
+],
+"step": 0.12,
+"dim": 6.048,
+"cam": [
+[
+0.0,
+-22,
+5.6,
+1.6,
+[
+-1.6,
+0,
+1.05
+],
+50
+],
+[
+4.647,
+-8,
+8.8,
+1.5,
+[
+0,
+0,
+1.0
+],
+50
+],
+[
+9.295,
+8,
+7.7,
+1.3,
+[
+0,
+0,
+1.0
+],
+50
+]
+]
+},
+"step": 2,
+"lens": 1.0,
+"sub": []
+},
+"mw1": {
+"v": "age",
+"py": "x_crowd.py",
+"base": "mw1",
+"dur": 5.08333,
+"ev": {
+"block": [
+[
+"oneman",
+1,
+1,
+-0.55,
+0,
+1,
+1
+],
+[
+"onewoman",
+1,
+1,
+0.55,
+0,
+1,
+1
+]
+],
+"on": [
+[
+0.15,
+[
+0
+],
+"r"
+],
+[
+4.132000000000001,
+[
+1
+],
+"r"
+]
+],
+"cam": [
+[
+0.0,
+-14,
+3.7,
+1.45,
+[
+0,
+0,
+1.12
+],
+50
+],
+[
+5.087,
+10,
+2.9,
+1.45,
+[
+0.18,
+0,
+1.18
+],
+50
+]
+]
+},
+"step": 2,
+"lens": 1.0,
+"sub": []
+},
+"bf1": {
+"v": "age",
+"py": "y_big5.py",
+"base": "bf1",
+"dur": 6.5,
+"ev": {
+"on": [
+2.657,
+3.597,
+4.377,
+5.157,
+5.657
+],
+"cam": [
+[
+0,
+-16,
+11.5,
+2.4,
+[
+0,
+0,
+0.35
+],
+50
+],
+[
+2.807,
+-14,
+6.0,
+1.9,
+[
+-3.7,
+0,
+0.45
+],
+50
+],
+[
+4.377,
+-2,
+6.0,
+1.9,
+[
+-0.3,
+0,
+0.45
+],
+50
+],
+[
+5.707,
+10,
+6.0,
+1.9,
+[
+3.6,
+0,
+0.45
+],
+50
+],
+[
+6.503333333333333,
+2,
+10.8,
+2.2,
+[
+0,
+0,
+0.35
+],
+50
+]
+]
+},
+"step": 2,
+"lens": 1.0,
+"sub": []
+},
+"pp8": {
+"v": "age",
+"py": "x_crowd.py",
+"base": "pp8",
+"dur": 10.29167,
+"ev": {
+"live": 0,
+"block": [
+[
+"mix",
+30,
+6,
+-3.1,
+0,
+0.74,
+0.95
+],
+[
+"mix",
+30,
+6,
+3.1,
+0,
+0.74,
+0.95
+]
+],
+"on": [
+[
+2.982,
+[
+0,
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16,
+17,
+18,
+19,
+20,
+21,
+22,
+23,
+24,
+25,
+26,
+27,
+28,
+29
+],
+"g"
+],
+[
+8.442,
+[
+30,
+31,
+32,
+33,
+34,
+35,
+36,
+37,
+38,
+39,
+40,
+41,
+42,
+43,
+44,
+45,
+46,
+47,
+48,
+49,
+50,
+51,
+52,
+53,
+54,
+55,
+56,
+57,
+58,
+59
+],
+"r"
+]
+],
+"step": 0.016,
+"appear": 0.0,
+"cam": [
+[
+0.0,
+-22,
+10.5,
+2.6,
+[
+0,
+1.2,
+1.0
+],
+50
+],
+[
+4.118,
+-10,
+9.2,
+2.6,
+[
+-1.6,
+1.4,
+1.1
+],
+50
+],
+[
+7.721,
+0,
+11.0,
+3.0,
+[
+-0.4,
+1.4,
+1.1
+],
+50
+],
+[
+10.295,
+10,
+11.6,
+3.0,
+[
+0,
+1.4,
+1.1
+],
+50
+]
+]
+},
+"step": 2,
+"lens": 1.0,
+"sub": []
+},
+"hb1": {
+"v": "age",
+"py": "x_heart.py",
+"base": "hb1",
+"dur": 6.29167,
+"ev": {
+"mode": "beat",
+"r0": 84,
+"r1": 84,
+"look": "gold",
+"cam": [
+[
+0.0,
+-26,
+14.0,
+1.0,
+[
+1.2,
+0,
+0.2
+],
+50
+],
+[
+3.147,
+-4,
+11.4,
+0.6,
+[
+1.5,
+0,
+0.2
+],
+50
+],
+[
+6.295,
+18,
+12.0,
+0.6,
+[
+1.5,
+0,
+0.2
+],
+50
+]
+]
+},
+"step": 1,
+"lens": 1.0,
+"sub": []
+},
+"rb2": {
+"v": "age",
+"py": "y_ring.py",
+"base": "rb2",
+"dur": 2.54167,
+"ev": {
+"stiff": 1,
+"bpm": 70,
+"cam": [
+[
+0.0,
+14,
+11.6,
+1.6,
+[
+2.9,
+0,
+0
+],
+50
+],
+[
+2.545,
+-8,
+10.6,
+1.0,
+[
+2.9,
+0,
+0
+],
+50
+]
+]
+},
+"step": 2,
+"lens": 1.0,
+"sub": []
+},
+"el1": {
+"v": "age",
+"py": "y_elas.py",
+"base": "el1",
+"dur": 12.625,
+"ev": {
+"fray": 7.403,
+"stiff": 8.653,
+"cam": [
+[
+0,
+-22,
+13.6,
+3.4,
+[
+0,
+0.8,
+0
+],
+50
+],
+[
+3.113,
+-6,
+9.0,
+1.6,
+[
+-1.0,
+0.8,
+0.2
+],
+50
+],
+[
+6.073,
+10,
+10.6,
+1.8,
+[
+0.6,
+0.8,
+0.1
+],
+50
+],
+[
+7.952999999999999,
+-8,
+7.2,
+1.2,
+[
+0.4,
+0.8,
+0.1
+],
+50
+],
+[
+9.353,
+12,
+9.6,
+1.6,
+[
+0,
+0.8,
+0
+],
+50
+],
+[
+12.628333333333334,
+2,
+12.4,
+2.6,
+[
+0,
+0.8,
+0
+],
+50
+]
+]
+},
+"step": 2,
+"lens": 1.0,
+"sub": []
+},
+"pp9": {
+"v": "age",
+"py": "x_crowd.py",
+"base": "pp9",
+"dur": 4.95833,
+"ev": {
+"block": [
+[
+"o",
+10,
+10,
+0,
+0,
+0.72,
+1
+]
+],
+"on": [
+[
+1.22,
+[
+0,
+1,
+3,
+4,
+6,
+7,
+9
+],
+"r"
+]
+],
+"step": 0.08,
+"dim": 1.52,
+"cam": [
+[
+0.0,
+-18,
+8.8,
+1.6,
+[
+0,
+0,
+1.0
+],
+50
+],
+[
+4.962,
+8,
+7.7,
+1.35,
+[
+0,
+0,
+1.0
+],
+50
+]
+]
+},
+"step": 2,
+"lens": 1.0,
+"sub": []
+},
+"mo1": {
+"v": "age",
+"py": "y_bp.py",
+"base": "mo1",
+"dur": 11.125,
+"ev": {
+"smile": 4.022,
+"focus": [
+[
+0,
+0
+],
+[
+1.662,
+0
+],
+[
+2.262,
+1
+],
+[
+3.9220000000000006,
+1
+],
+[
+4.422000000000001,
+0
+],
+[
+11.128333333333334,
+0
+]
+],
+"cam": [
+[
+0,
+-20,
+1.7,
+1.25,
+[
+-0.02,
+0.05,
+1.02
+],
+50
+],
+[
+2.162,
+-8,
+0.66,
+1.02,
+[
+-0.07,
+-0.42,
+0.83
+],
+50
+],
+[
+3.9220000000000006,
+5,
+0.6,
+1.0,
+[
+-0.07,
+-0.42,
+0.83
+],
+50
+],
+[
+4.722,
+10,
+1.55,
+1.18,
+[
+0.1,
+0.0,
+1.03
+],
+50
+],
+[
+11.128333333333334,
+-8,
+1.25,
+1.2,
+[
+0.12,
+0.02,
+1.06
+],
+50
+]
+]
+},
+"step": 2,
+"lens": 1.0,
+"sub": []
+},
+"cp1": {
+"v": "age",
+"py": "y_art.py",
+"base": "cp1",
+"dur": 10.08333,
+"ev": {
+"mode": "heal",
+"ages": [
+[
+0,
+54
+]
+],
+"shrink": 4.941000000000001,
+"cap": 6.281,
+"cam": [
+[
+0.0,
+-14,
+14.5,
+2.0,
+[
+0.4,
+0.2,
+0
+],
+50
+],
+[
+5.043,
+-10,
+9.6,
+0.6,
+[
+1.0,
+0.1,
+0
+],
+50
+],
+[
+10.087,
+-5,
+6.9,
+-0.6,
+[
+1.1,
+0,
+0
+],
+50
+]
+]
+},
+"step": 2,
+"lens": 1.0,
+"sub": [],
+"roll": 90
+},
+"wk1": {
+"v": "age",
+"py": "w_park.py",
+"base": "wk1",
+"dur": 5.16667,
+"ev": {
+"sky": "morning",
+"who": [
+[
+"oldm",
+-0.42,
+0,
+0
+],
+[
+"oldw",
+0.42,
+0.1,
+0.5
+]
+]
+},
+"step": 1,
+"lens": 1.0,
+"sub": []
+},
+"sp3": {
+"v": "age",
+"py": "y_steps.py",
+"base": "sp3",
+"dur": 4.25,
+"ev": {
+"on": [
+[
+-3,
+0,
+"y"
+],
+[
+-3,
+1,
+"y"
+],
+[
+-3,
+2,
+"y"
+],
+[
+-3,
+3,
+"y"
+],
+[
+-3,
+4,
+"y"
+]
+],
+"cam": [
+[
+0.0,
+-84,
+10.2,
+2.9,
+[
+0,
+-2.8,
+2.15
+],
+50
+],
+[
+4.253,
+-94,
+9.0,
+2.8,
+[
+0,
+-2.8,
+2.25
+],
+50
+]
+]
+},
+"step": 2,
+"lens": 1.0,
+"sub": []
+},
+"sp4": {
+"v": "age",
+"py": "y_steps.py",
+"base": "sp4",
+"dur": 7.58333,
+"ev": {
+"on": [
+[
+-3,
+2,
+"b"
+],
+[
+3.739,
+3,
+"y"
+]
+],
+"climb": 1.8390000000000002,
+"cam": [
+[
+0.0,
+-104,
+6.4,
+2.4,
+[
+0,
+-3.1,
+2.05
+],
+50
+],
+[
+3.414,
+-88,
+5.0,
+2.5,
+[
+0,
+-3.5,
+2.2
+],
+50
+],
+[
+7.587,
+-72,
+4.2,
+2.7,
+[
+0,
+-4.1,
+2.5
+],
+50
+]
+]
+},
+"step": 1,
+"lens": 1.0,
+"sub": []
+}
+}

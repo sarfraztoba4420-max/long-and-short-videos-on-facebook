@@ -1,0 +1,4 @@
+2_Four_Hours_Of_Sleep.mp4 ['h264,1080,1920,24/1,44.666667', 'aac,0/0,44.662000', '44.666667,38157322']
+ frames 1072 longest still 3 frames near 27.46 s; min/median motion 0.03 2.94 ; darkest frame mean 10.1 at 24.79
+ loop seam (last->first) 16.31
+ loudness -14.1 LUFS; true peak -1.8 dBFS

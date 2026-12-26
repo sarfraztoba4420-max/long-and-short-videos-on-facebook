@@ -1,0 +1,4 @@
+5_Tiny_Pacemaker.mp4 ['h264,1080,1920,24/1,47.875000', 'aac,0/0,47.854000', '47.875000,42440210']
+ frames 1149 longest still 0 frames near 0.0 s; min/median motion 0.37 3.46 ; darkest frame mean 24.0 at 4.0
+ loop seam (last->first) 37.0
+ loudness -14.2 LUFS; true peak -1.7 dBFS

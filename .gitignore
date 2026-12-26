@@ -1,0 +1,20 @@
+# Rendered videos and sound: too big for GitHub (100 MB per file)
+*.mp4
+*.mov
+*.wav
+*.mp3
+# Build output and caches
+__pycache__/
+*.pyc
+node_modules/
+.venv/
+venv/
+*.blend
+*.blend1
+*.log
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+credentials*.json

@@ -1,0 +1,4 @@
+5_One_Can_Of_Soda.mp4 ['h264,1080,1920,24/1,42.458333', 'aac,0/0,42.452000', '42.458333,48975907']
+ frames 1019 longest still 0 frames near 0.0 s; min/median motion 0.13 5.47 ; darkest frame mean 17.9 at 2.42
+ loop seam (last->first) 8.56
+ loudness -14.2 LUFS; true peak -1.2 dBFS

@@ -1,0 +1,10 @@
+const {chromium}=require('playwright'),http=require('http'),fs=require('fs'),cr=require('crypto');(async()=>{const D='site3';
+const s=http.createServer((q,r)=>{try{r.end(fs.readFileSync(D+(q.url==='/'?'/index.html':decodeURI(q.url))))}catch{console.log('404',q.url);r.statusCode=404;r.end()}}).listen(8131);
+const b=await chromium.launch();const p=await b.newPage({viewport:{width:390,height:844}});p.on('pageerror',e=>console.log('ERR',e.message));
+await p.addInitScript(()=>{window.S=[];window.claude={use:async n=>n==='downloads'?{save:async({filename,data})=>{const h=await crypto.subtle.digest('SHA-256',await data.arrayBuffer());S.push([filename,data.size,[...new Uint8Array(h)].map(x=>x.toString(16).padStart(2,'0')).join('')])}}:null}});
+await p.goto('http://localhost:8131/');const F=p.locator('[data-v]');const n=await F.count();console.log('buttons',n);
+for(let i=0;i<n;i++){const x=F.nth(i),v=(await x.getAttribute('data-v')).split(' ');const h=cr.createHash('sha256').update(Buffer.concat(v.map(o=>fs.readFileSync(D+'/'+o)))).digest('hex');const c=await p.evaluate(()=>S.length);await x.click();await p.waitForFunction(c=>S.length>c,c,{timeout:60000});await p.waitForTimeout(100);const r=await p.evaluate(()=>S.at(-1));console.log(r[0],r[1],r[2]===h?'MATCH':'DIFF')}
+for(const x of await p.locator('[data-save]').all()){const c=await p.evaluate(()=>S.length);await x.click();await p.waitForTimeout(250);if(await p.evaluate(()=>S.length)==c)console.log('no save',await x.getAttribute('data-save'))}
+console.log('saves',await p.evaluate(()=>S.length),'width',await p.evaluate(()=>document.documentElement.scrollWidth));
+await p.evaluate(()=>scrollTo(0,0));await p.waitForTimeout(300);await p.screenshot({path:'p1.png'});await p.evaluate(()=>scrollTo(0,document.querySelector('#l7').offsetTop-60));await p.waitForTimeout(400);await p.screenshot({path:'p2.png'});
+await p.setViewportSize({width:1100,height:844});await p.evaluate(()=>scrollTo(0,0));await p.waitForTimeout(300);await p.screenshot({path:'p3.png'});await b.close();s.close()})()

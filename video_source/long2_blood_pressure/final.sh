@@ -1,0 +1,3 @@
+cd /tmp/claude-0/s/403302907423/scratchpad/bp; O=/home/user/YouTube_Pilot/LongForm/2_High_Blood_Pressure_3D_1080p.mp4
+for k in $(seq -w 00 $(($1-1))); do echo "file '$PWD/seg/$k.mp4'"; done > list.txt; [ -f seg/t80.mp4 ] && sed -i "s#^file '$PWD/seg/13.mp4'#file '$PWD/seg/t80.mp4'\nfile '$PWD/seg/t81.mp4'\nfile '$PWD/seg/t82.mp4'\nfile '$PWD/seg/t83.mp4'#" list.txt
+ffmpeg -v error -y -f concat -safe 0 -i list.txt -i mix.m4a -map 0:v -map 1:a -c copy -movflags +faststart $O; ffprobe -v error -show_entries stream=codec_type,width,height,nb_frames,duration -show_entries format=size,duration -of compact $O

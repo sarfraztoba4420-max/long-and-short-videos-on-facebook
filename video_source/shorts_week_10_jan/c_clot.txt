@@ -1,0 +1,4 @@
+2_Stroke_Clot_Removal.mp4 ['h264,1080,1920,24/1,41.416667', 'aac,0/0,41.406000', '41.416667,41801793']
+ frames 994 longest still 0 frames near 0.0 s; min/median motion 0.33 3.71 ; darkest frame mean 37.7 at 5.58
+ loop seam (last->first) 36.5
+ loudness -14.2 LUFS; true peak -1.8 dBFS

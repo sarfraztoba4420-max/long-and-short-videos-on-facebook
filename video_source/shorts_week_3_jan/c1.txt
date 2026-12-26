@@ -1,0 +1,4 @@
+3_Energy_Drink_60_Minutes.mp4 ['h264,1080,1920,24/1,48.541667', 'aac,0/0,48.527000', '48.541667,54561558']
+ frames 1165 longest still 0 frames near 0.0 s; min/median motion 0.3 4.62 ; darkest frame mean 17.6 at 40.67
+ loop seam (last->first) 9.38
+ loudness -14.2 LUFS; true peak -1.8 dBFS

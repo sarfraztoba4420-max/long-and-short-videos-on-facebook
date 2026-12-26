@@ -1,0 +1,1 @@
+/home/user/YouTube_Pilot/Shorts_3D/3_Energy_Drink_60_Minutes.mp4 match 0.971 [('seat', 'seed'), ('pushed', 'push'), ('nine', 'night'), ('over', 'up')]

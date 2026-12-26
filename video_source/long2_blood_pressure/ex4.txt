@@ -1,0 +1,6 @@
+pshots.py w1 1:46:2
+props.py salt 1:12:2
+pshots.py l10 64:68:1
+pshots.py e5 44:56:1
+pshots.py h5 30:51:1
+pshots.py f6 13:41:2
