@@ -65,7 +65,7 @@ soda, what soda does to your body, sugar, added sugar, can of soda, sugar and li
 ## Short 11: Stent
 
 ```
-stent, how a stent works, heart stent, angioplasty, blocked artery, coronary artery disease, heart attack treatment, stent procedure, stent animation, cardiology, heart health, 3d body animation, body inside animation, 3d animation, medical animation, human body, anatomy
+heart stent, stent, how a stent works, heart stent surgery animation, angioplasty, blocked artery, clogged arteries, heart attack, coronary artery disease, cardiology, heart health, 3d body animation, body inside animation, 3d animation, medical animation, human body, anatomy
 ```
 
 ## Short 12: Stroke clot removal
@@ -77,31 +77,31 @@ stroke, thrombectomy, mechanical thrombectomy, stroke treatment, brain clot remo
 ## Short 13: Hole in the heart
 
 ```
-hole in the heart, atrial septal defect, asd, asd closure, congenital heart defect, heart defect, hole in heart repair, heart procedure, heart murmur, cardiology, heart health, 3d body animation, body inside animation, 3d animation, medical animation, human body, anatomy
+hole in heart, hole in the heart, atrial septal defect, asd, asd closure, congenital heart defect, hole in heart repair, heart surgery, heart murmur, cardiology, heart health, 3d body animation, body inside animation, 3d animation, medical animation, human body, anatomy
 ```
 
 ## Short 14: New heart valve
 
 ```
-heart valve replacement, tavr, tavi, aortic stenosis, new heart valve, aortic valve, valve replacement without open heart surgery, heart valve animation, cardiology, heart health, 3d body animation, body inside animation, 3d animation, medical animation, human body, anatomy
+tavr, heart surgery, heart valve replacement, tavi, aortic stenosis, aortic valve, new heart valve, valve replacement without open heart surgery, heart valve animation, cardiology, heart health, 3d body animation, body inside animation, 3d animation, medical animation, human body, anatomy
 ```
 
 ## Short 15: Tiny pacemaker
 
 ```
-pacemaker, leadless pacemaker, tiny pacemaker, smallest pacemaker, how a pacemaker works, slow heartbeat, bradycardia, heart rhythm, heart block, cardiology, heart health, 3d body animation, body inside animation, 3d animation, medical animation, human body, anatomy
+pacemaker, pacemakers, leadless pacemaker, tiny pacemaker, pacemaker implantation, how a pacemaker works, slow heartbeat, bradycardia, heart rhythm, cardiology, heart health, 3d body animation, body inside animation, 3d animation, medical animation, human body, anatomy
 ```
 
 ## Short 16: Sock marks
 
 ```
-sock marks, swollen legs, swollen ankles, pitting edema, edema, leg swelling, heart failure signs, heart failure symptoms, fluid retention, swollen feet, heart health, 3d body animation, body inside animation, 3d animation, medical animation, human body, anatomy
+swollen ankles, swollen feet, leg swelling, sock marks, swollen legs, pitting edema, edema, heart failure signs, heart failure symptoms, fluid retention, heart health, 3d body animation, body inside animation, 3d animation, medical animation, human body, anatomy
 ```
 
 ## Short 17: Dizzy when you stand
 
 ```
-dizzy when standing up, dizziness, lightheaded when standing, orthostatic hypotension, low blood pressure, head rush, why do i get dizzy, seeing black when standing up, dehydration, fainting, heart health, 3d body animation, body inside animation, 3d animation, medical animation, human body, anatomy
+dizzy, dizziness, dizzy when standing up, why do i get dizzy when i stand up, low blood pressure, blood pressure, orthostatic hypotension, head rush, seeing black when standing up, dehydration, fainting, heart health, 3d body animation, body inside animation, 3d animation, medical animation, human body, anatomy
 ```
 
 ## Short 18: Inside a paper cut
@@ -119,7 +119,7 @@ varicose veins, varicose veins causes, why veins bulge, vein valves, spider vein
 ## Short 20: Skipped heartbeat
 
 ```
-heart skips a beat, skipped heartbeat, heart palpitations, palpitations, pvc heart, premature ventricular contractions, irregular heartbeat, ectopic beats, heart flutter, heart thump, heart health, 3d body animation, body inside animation, 3d animation, medical animation, human body, anatomy
+heart palpitations, heart skips a beat, skipped heartbeat, palpitations, heart palpitations anxiety, pvc heart, premature ventricular contractions, irregular heartbeat, ectopic beats, heart flutter, heart health, 3d body animation, body inside animation, 3d animation, medical animation, human body, anatomy
 ```
 
 ## Long 1: Heart attack, minute by minute
@@ -143,13 +143,13 @@ blood pressure, high blood pressure, blood pressure monitor, normal blood pressu
 ## Long 4: Walk 30 minutes a day
 
 ```
-walking, walking 30 minutes a day, benefits of walking, what happens when you walk every day, walking for heart health, walking for weight loss, lower blood pressure, blood sugar, daily walk, exercise benefits, heart health, 3d body animation, body inside animation, 3d animation, medical animation, human body, anatomy
+walking benefits, benefits of walking, walking, walking 30 minutes a day, what happens when you walk every day, walking for heart health, walking for weight loss, lower blood pressure, blood sugar, daily walk, heart health, 3d body animation, body inside animation, 3d animation, medical animation, human body, anatomy
 ```
 
 ## Long 5: 30 days without alcohol
 
 ```
-30 days without alcohol, quit drinking, dry january, what happens when you stop drinking, no alcohol for 30 days, alcohol and liver, fatty liver, alcohol withdrawal, benefits of quitting alcohol, sober, heart health, 3d body animation, body inside animation, 3d animation, medical animation, human body, anatomy
+quit drinking, quit alcohol, stop drinking alcohol, 30 days without alcohol, quit drinking alcohol, i quit alcohol, dry january, what happens when you stop drinking, alcohol and liver, fatty liver, sober, heart health, 3d body animation, body inside animation, 3d animation, medical animation, human body, anatomy
 ```
 
 ## Long 6: Your arteries at every age
@@ -161,11 +161,11 @@ arteries, clogged arteries, atherosclerosis, arteries by age, plaque buildup, he
 ## Long 7: Where belly fat goes
 
 ```
-belly fat, visceral fat, how to lose belly fat, where does fat go when you lose weight, weight loss, belly fat loss, fat burning, visceral fat explained, waist size, fatty liver, heart health, 3d body animation, body inside animation, 3d animation, medical animation, human body, anatomy
+belly fat, lose belly fat, burn belly fat, how to lose belly fat, belly fat loss, visceral fat, where does fat go when you lose weight, weight loss, waist size, fatty liver, heart health, 3d body animation, body inside animation, 3d animation, medical animation, human body, anatomy
 ```
 
 ## Long 8: High blood sugar
 
 ```
-high blood sugar, blood sugar, diabetes, type 2 diabetes, prediabetes, diabetes symptoms, what high blood sugar does to your body, a1c, insulin resistance, lower blood sugar, heart health, 3d body animation, body inside animation, 3d animation, medical animation, human body, anatomy
+high blood sugar, blood sugar, blood sugar levels, how to lower blood sugar, diabetes, type 2 diabetes, prediabetes, diabetes symptoms, what high blood sugar does to your body, a1c, insulin resistance, heart health, 3d body animation, body inside animation, 3d animation, medical animation, human body, anatomy
 ```
